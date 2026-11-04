@@ -1,6 +1,6 @@
 // Resell Pro Service Worker v3
 // HTML: Netzwerk zuerst (Updates kommen sofort an), Rest: Cache zuerst
-const CACHE = 'resell-pro-v3-0-0';
+const CACHE = 'resell-pro-v3-1-0';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {

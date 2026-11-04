@@ -79,7 +79,7 @@
         .nav-btn {
             flex: 1; padding: 11px 0 9px; background: transparent; border: none;
             color: var(--text-muted); font-family: 'Inter', sans-serif; font-weight: 600;
-            font-size: 0.58rem; cursor: pointer; text-transform: uppercase; letter-spacing: 0.5px;
+            font-size: 0.54rem; cursor: pointer; text-transform: uppercase; letter-spacing: 0.3px;
             display: flex; flex-direction: column; align-items: center; gap: 5px; transition: color 0.2s;
             position: relative;
         }
@@ -90,6 +90,7 @@
         .nav-btn.nav-plus.active svg { filter: drop-shadow(0 0 8px rgba(59,130,246,0.7)); }
         .nav-dot { position: absolute; top: 7px; left: calc(50% + 8px); min-width: 15px; height: 15px; padding: 0 4px; border-radius: 8px; background: var(--orange); color: #000; font-size: 0.55rem; font-weight: 700; display: none; align-items: center; justify-content: center; letter-spacing: 0; }
         .nav-dot.show { display: flex; }
+        .nav-dot.blue { background: var(--accent); color: #fff; }
 
         .container { padding: 16px; display: none; position: relative; z-index: 1; animation: fadeUp 0.2s ease-out; }
         .container.active { display: block; }
@@ -129,6 +130,7 @@
 
         .item-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px; margin-bottom: 10px; position: relative; overflow: hidden; }
         .item-card.is-transit { border-color: rgba(245,158,11,0.25); }
+        .item-card.is-pending { border-color: rgba(59,130,246,0.3); }
         .item-card.is-scam   { border-color: rgba(239,68,68,0.3); background: rgba(239,68,68,0.04); }
         .item-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border); gap: 10px; }
         .item-name { font-weight: 600; font-size: 1rem; line-height: 1.3; flex: 1; min-width: 0; cursor: pointer; }
@@ -157,6 +159,8 @@
 
         .info-block { font-size: 0.8rem; padding: 9px 12px; border-radius: var(--radius-sm); margin-bottom: 10px; line-height: 1.5; word-break: break-word; }
         .info-block.tracking-block { background: var(--accent-dim); border-left: 2px solid var(--accent); }
+        .pending-banner { background: linear-gradient(135deg, rgba(59,130,246,0.12), rgba(59,130,246,0.04)); border: 1px solid rgba(59,130,246,0.3); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; display: flex; gap: 12px; align-items: center; cursor: pointer; }
+        .pending-banner .pb-val { font-family: 'DM Mono', monospace; font-size: 1.15rem; color: var(--accent); margin-left: auto; white-space: nowrap; }
         .info-block.notes-block    { background: var(--orange-dim); border-left: 2px solid var(--orange); color: var(--orange); }
         .info-block.costs-block    { background: var(--purple-dim); border-left: 2px solid var(--purple); color: var(--purple); }
         .info-block.muted-block    { background: var(--surface-2); border-left: 2px solid var(--border-strong); color: var(--text-sub); }
@@ -204,7 +208,9 @@
         .form-block select { background-image: linear-gradient(45deg, transparent 50%, var(--text-muted) 50%), linear-gradient(135deg, var(--text-muted) 50%, transparent 50%); background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 32px; }
         .form-block input:focus, .form-block select:focus, .form-block textarea:focus { outline: none; border-color: var(--accent); background-color: rgba(59,130,246,0.04); }
         .form-block .hint { font-size: 0.7rem; color: var(--text-muted); margin-top: 5px; line-height: 1.4; }
-        input[type="date"] { min-height: 46px; }
+        input[type="date"] { min-height: 46px; display: block; min-width: 0; text-align: left; }
+        input[type="date"]::-webkit-date-and-time-value { text-align: left; }
+        .form-row > * { min-width: 0; }
         input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.7); }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
         .form-check { display: flex; gap: 10px; align-items: center; font-size: 0.85rem; color: var(--text-sub); margin-bottom: 14px; }
@@ -371,6 +377,11 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="12" y1="6" x2="12" y2="18"/><line x1="6" y1="12" x2="18" y2="12"/></svg>
         Neu
     </button>
+    <button class="nav-btn" data-tab="tab-pending" onclick="switchTab('tab-pending')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        Pending
+        <span class="nav-dot blue" id="nav-dot-pending"></span>
+    </button>
     <button class="nav-btn" data-tab="tab-sold" onclick="switchTab('tab-sold')">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/><path d="M9 12l2 2 4-4"/></svg>
         Archiv
@@ -395,6 +406,7 @@
         </div>
     </div>
     <div id="dash-setup"></div>
+    <div id="dash-pending"></div>
     <div id="dash-todos"></div>
 
     <div class="section-label">
@@ -478,6 +490,19 @@
     <div id="add-form"></div>
 </div>
 
+<!-- ═══════════ PENDING ═══════════ -->
+<div id="tab-pending" class="container">
+    <div class="page-header">
+        <div><div class="page-title">Pending</div><div class="page-subtitle" id="pending-sub">Versendet, Geld noch nicht da</div></div>
+        <span class="badge badge-accent" id="pending-count-badge">0</span>
+    </div>
+    <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="search-pending" placeholder="Modell, Käufer, Sendungsnummer..." oninput="renderPendingSales()">
+    </div>
+    <div id="pending-list"></div>
+</div>
+
 <!-- ═══════════ ARCHIV ═══════════ -->
 <div id="tab-sold" class="container">
     <div class="page-header">
@@ -537,6 +562,17 @@
 
 <div class="modal-backdrop stack" id="modal-sell"><div class="modal-sheet"><div class="modal-handle"></div><div class="modal-title" id="modal-sell-title">Verkauf buchen</div><div id="sell-body"></div>
     <div class="btn-row"><button class="btn btn-ghost" onclick="closeModal('modal-sell')">Abbruch</button><button class="btn btn-green" onclick="confirmSell()">Verkauf buchen ✓</button></div>
+</div></div>
+
+<div class="modal-backdrop stack" id="modal-paid"><div class="modal-sheet"><div class="modal-handle"></div>
+    <div class="modal-title c-green" id="paid-title">Geld erhalten</div>
+    <div class="modal-sub">Erst jetzt zählt der Verkauf als Einnahme (Zahlungsdatum).</div>
+    <div class="form-row">
+        <div class="form-block"><label>Betrag erhalten (€)</label><input type="number" id="paid-amount" step="0.01" inputmode="decimal"></div>
+        <div class="form-block"><label>Datum Geldeingang</label><input type="date" id="paid-date"></div>
+    </div>
+    <div class="form-block"><label>Gebühren (€), falls abgezogen</label><input type="number" id="paid-fees" step="0.01" inputmode="decimal" placeholder="0,00"></div>
+    <div class="btn-row"><button class="btn btn-ghost" onclick="closeModal('modal-paid')">Abbruch</button><button class="btn btn-green" onclick="confirmPaid()">✓ Geld ist da</button></div>
 </div></div>
 
 <div class="modal-backdrop stack" id="modal-costs"><div class="modal-sheet"><div class="modal-handle"></div><div class="modal-title">Kosten zum Gerät</div>
@@ -610,7 +646,7 @@
 // ════════════════════════════════════════════
 'use strict';
 
-const APP_VERSION = '3.0.0';
+const APP_VERSION = '3.1.0';
 const STORE_KEY = 'resellPro_v3';
 const LEGACY_KEYS = ['resellData_v2', 'resellData_v1'];
 
@@ -742,7 +778,7 @@ function emptyState() {
 function normalizeItem(i) {
     const it = Object.assign({}, i);
     it.id = it.id || uid();
-    it.status = ['transit','inventory','sold','scam'].includes(it.status) ? it.status : 'inventory';
+    it.status = ['transit','inventory','pending','sold','scam'].includes(it.status) ? it.status : 'inventory';
     it.name = String(it.name || 'Unbenannt');
     it.condition = it.condition || '';
     it.notes = it.notes || '';
@@ -765,6 +801,9 @@ function normalizeItem(i) {
     it.sellShipping = num(it.sellShipping);
     it.sellFees = num(it.sellFees);
     it.arrivedDate = isValidDate(it.arrivedDate) ? it.arrivedDate : null;
+    it.shipDate = isValidDate(it.shipDate) ? it.shipDate : null;     // Versand an Käufer
+    it.outCarrier = it.outCarrier || 'DHL';
+    it.outTracking = it.outTracking || '';
     it.adjustments = Array.isArray(it.adjustments) ? it.adjustments.map(a => ({ id: a.id || uid(), date: isValidDate(a.date) ? a.date : it.buyDate, amount: num(a.amount), dir: a.dir === 'out' ? 'out' : 'in', note: a.note || '' })) : [];
     if (!Array.isArray(it.costItems)) {
         // Altdaten: Kosten waren eine Summe
@@ -882,7 +921,7 @@ function nextNr(prefix, date) {
     return `${prefix}-${y}-${String(state.counters[key]).padStart(3, '0')}`;
 }
 function ensureAnkaufNr(it) { if (!it.ankaufNr) it.ankaufNr = nextNr('AK', it.buyDate); return it.ankaufNr; }
-function ensureInvoiceNr(it) { if (!it.invoiceNr) it.invoiceNr = nextNr('RE', it.sellDate || today()); return it.invoiceNr; }
+function ensureInvoiceNr(it) { if (!it.invoiceNr) it.invoiceNr = nextNr('RE', it.sellDate || it.shipDate || today()); return it.invoiceNr; }
 
 // ── Gewerbe Logik ─────────────────────────────
 function startDate() { return state.settings.startDate || ''; }
@@ -900,7 +939,7 @@ function itemAdjIn(it) { return sum(it.adjustments.filter(a => a.dir === 'in'), 
 function itemAdjOut(it) { return sum(it.adjustments.filter(a => a.dir === 'out'), a => a.amount); }
 function itemInvest(it) { return it.buyPrice + itemCosts(it) - itemAdjIn(it); }
 function itemProfit(it) { return it.sellPrice - itemAdjOut(it) - it.sellShipping - it.sellFees - itemInvest(it); }
-function itemLoss(it) { return itemInvest(it); }
+function itemLoss(it) { return itemInvest(it) + (it.shipDate ? it.sellShipping : 0); }   // bei verschicktem Gerät zählt das Porto mit
 function itemEstProfit(it) { return it.targetPrice ? it.targetPrice - itemInvest(it) : null; }
 function itemMargin(it) { const inv = itemInvest(it); return inv > 0 ? itemProfit(it) / inv * 100 : 0; }
 
@@ -933,7 +972,8 @@ function buildLedger() {
         const src = { k: 'item', id: it.id };
         const pre = s && it.buyDate < s;
         if (pre) {
-            const owned = it.status !== 'scam' && !(it.status === 'sold' && it.sellDate && it.sellDate < s);
+            const gone = it.status === 'sold' ? it.sellDate : it.status === 'pending' ? it.shipDate : null;
+            const owned = it.status !== 'scam' && !(gone && gone < s);
             if (owned) {
                 const before = sum(it.costItems.filter(c => c.date < s), c => c.amount);
                 E.push({ date: s, dir: 'out', amount: round2(it.buyPrice + before), euer: 'ware', kind: 'einlage', text: `Einlage Warenbestand: ${it.name}`, nr: it.ankaufNr, pay: 'Einlage', src });
@@ -946,9 +986,11 @@ function buildLedger() {
             if (a.dir === 'in') push({ date: a.date, dir: 'in', amount: a.amount, euer: 'ware', kind: 'erstattung', text: `Erstattung erhalten: ${it.name}${a.note ? ' (' + a.note + ')' : ''}`, nr: it.ankaufNr, pay: '', src });
             else push({ date: a.date, dir: 'out', amount: a.amount, euer: 'erloes', kind: 'erstattung', text: `Erstattung an Käufer: ${it.name}${a.note ? ' (' + a.note + ')' : ''}`, nr: it.invoiceNr, pay: '', src });
         });
+        // Versandkosten zählen am Versandtag (dann wird bezahlt), auch wenn das Geld vom Käufer noch fehlt
+        if ((it.status === 'sold' || it.status === 'pending') && (it.shipDate || it.sellDate))
+            push({ date: it.shipDate || it.sellDate, dir: 'out', amount: it.sellShipping, euer: 'uebrige', kind: 'versand', text: `Versand: ${it.name}`, nr: it.invoiceNr, pay: '', src });
         if (it.status === 'sold' && it.sellDate) {
             push({ date: it.sellDate, dir: 'in', amount: it.sellPrice, euer: 'erloes', kind: 'verkauf', text: `Verkauf ${it.name}`, nr: it.invoiceNr, pay: it.sellPayment, src });
-            push({ date: it.sellDate, dir: 'out', amount: it.sellShipping, euer: 'uebrige', kind: 'versand', text: `Versand: ${it.name}`, nr: it.invoiceNr, pay: '', src });
             push({ date: it.sellDate, dir: 'out', amount: it.sellFees, euer: 'uebrige', kind: 'gebuehr', text: `Gebühren: ${it.name}`, nr: it.invoiceNr, pay: '', src });
         }
     }
@@ -979,7 +1021,8 @@ function kuRevenue(y, ledger) {
 
 function stockAt(dateStr) {
     // Warenbestand (EK + Kosten) zum Stichtag
-    return state.items.filter(it => it.status !== 'scam' && it.buyDate <= dateStr && !(it.status === 'sold' && it.sellDate && it.sellDate <= dateStr))
+    // versendete Geräte (Pending) sind kein Bestand mehr, sondern eine offene Forderung
+    return state.items.filter(it => { const gone = it.status === 'sold' ? it.sellDate : it.status === 'pending' ? it.shipDate : null; return it.status !== 'scam' && it.buyDate <= dateStr && !(gone && gone <= dateStr); })
         .map(it => ({ it, value: round2(it.buyPrice + sum(it.costItems.filter(c => c.date <= dateStr), c => c.amount) - sum(it.adjustments.filter(a => a.dir === 'in' && a.date <= dateStr), a => a.amount)) }));
 }
 
@@ -1163,7 +1206,7 @@ const carrierOpts = [['DHL','📦 DHL'],['Hermes','📫 Hermes'],['DPD','🚚 DP
 function itemFormHTML(p, it, mode) {
     const edit = mode === 'edit';
     const statusOpts = edit
-        ? [['inventory','Im Lager'],['transit','Unterwegs'],['sold','Verkauft'],['scam','Ausfall / Scam']]
+        ? [['inventory','Im Lager'],['transit','Unterwegs'],['pending','Versendet, Geld offen'],['sold','Verkauft'],['scam','Ausfall / Scam']]
         : [['inventory','Sofort im Lager (physisch da)'],['transit','Noch unterwegs (Paket)']];
     const pv = mode === 'add' ? 'updateProfitPreview()' : '';
     let h = '';
@@ -1187,8 +1230,13 @@ function itemFormHTML(p, it, mode) {
             <label class="form-check"><input type="checkbox" id="${p}-sId"${it.seller.idChecked ? ' checked' : ''}> Ausweis gesehen / Identität geprüft</label>
           </details>`;
     if (edit) {
-        h += `<details class="fold" id="${p}-sale-wrap"${it.status === 'sold' ? ' open' : ''} style="display:${it.status === 'sold' ? 'block' : 'none'}"><summary>Verkauf</summary>
-            ${frow(fi(`${p}-sellPrice`, 'Verkaufspreis (€)', it.sellPrice || '', { type: 'number' }), fi(`${p}-sellDate`, 'Datum (Geld erhalten)', it.sellDate || today(), { type: 'date' }))}
+        const saleOn = it.status === 'sold' || it.status === 'pending';
+        h += `<details class="fold" id="${p}-sale-wrap"${saleOn ? ' open' : ''} style="display:${saleOn ? 'block' : 'none'}"><summary>Verkauf</summary>
+            ${frow(fi(`${p}-sellPrice`, 'Verkaufspreis (€)', it.sellPrice || '', { type: 'number' }), fi(`${p}-sellDate`, 'Geld erhalten am', it.sellDate || (it.status === 'sold' ? today() : ''), { type: 'date', wrap: `${p}-sellDate-wrap`, hidden: it.status === 'pending' }))}
+            ${fi(`${p}-shipDate`, 'Versendet am', it.shipDate || '', { type: 'date', hint: 'Leer lassen bei Abholung' })}
+            <div class="form-block"><label>Versand an Käufer: Carrier & Sendungsnummer</label>
+            <div style="display:grid;grid-template-columns:128px 1fr;gap:8px;"><select id="${p}-outCarrier">${opt(carrierOpts, it.outCarrier || 'DHL')}</select>
+            <input type="text" id="${p}-outTracking" value="${esc(it.outTracking)}" placeholder="Sendungsnummer..." autocomplete="off"></div></div>
             ${frow(fsel(`${p}-sellPlatform`, 'Verkauft über', PLATFORMS, it.sellPlatform, { blank: 'Bitte wählen' }), fsel(`${p}-sellPayment`, 'Zahlung per', PAYMENTS, it.sellPayment, { blank: 'Bitte wählen' }))}
             ${frow(fi(`${p}-sellShipping`, 'Versand (du zahlst)', it.sellShipping || '', { type: 'number', ph: '0,00' }), fi(`${p}-sellFees`, 'Gebühren (€)', it.sellFees || '', { type: 'number', ph: '0,00' }))}
             ${fi(`${p}-bName`, 'Käufer Name', it.buyer.name, { ph: 'für die Rechnung' })}
@@ -1207,14 +1255,20 @@ function itemFormHTML(p, it, mode) {
 function toggleItemFormParts(p) {
     const st = v(`${p}-status`);
     const tw = $(`${p}-tracking-wrap`); if (tw) tw.style.display = st === 'transit' ? 'block' : 'none';
-    const sw = $(`${p}-sale-wrap`); if (sw) { sw.style.display = st === 'sold' ? 'block' : 'none'; if (st === 'sold') sw.open = true; }
+    const on = st === 'sold' || st === 'pending';
+    const sw = $(`${p}-sale-wrap`); if (sw) { sw.style.display = on ? 'block' : 'none'; if (on) sw.open = true; }
+    const sd = $(`${p}-sellDate-wrap`); if (sd) sd.style.display = st === 'pending' ? 'none' : 'block';
+    const sdi = $(`${p}-sellDate`); if (sdi && st === 'sold' && !sdi.value) sdi.value = today();
 }
 function readItemForm(p, it, mode) {
     const name = v(`${p}-name`), buyDate = v(`${p}-buyDate`), buyPriceRaw = v(`${p}-buyPrice`);
     if (!name || !isValidDate(buyDate) || buyPriceRaw === '') return 'Bitte Produkt, Ankaufsdatum und EK angeben.';
     const status = v(`${p}-status`);
     if (mode === 'edit' && status === 'sold') {
-        if (v(`${p}-sellPrice`) === '' || !isValidDate(v(`${p}-sellDate`))) return 'Für Verkauft bitte VK Preis und Datum angeben.';
+        if (v(`${p}-sellPrice`) === '' || !isValidDate(v(`${p}-sellDate`))) return 'Für Verkauft bitte VK Preis und Datum Geldeingang angeben.';
+    }
+    if (mode === 'edit' && status === 'pending') {
+        if (v(`${p}-sellPrice`) === '' || !isValidDate(v(`${p}-shipDate`))) return 'Für Pending bitte VK Preis und Versanddatum angeben.';
     }
     it.status = status;
     it.name = name; it.condition = v(`${p}-condition`); it.imei = v(`${p}-imei`).replace(/\s+/g, '');
@@ -1224,12 +1278,15 @@ function readItemForm(p, it, mode) {
     it.seller = { name: v(`${p}-sName`), street: v(`${p}-sStreet`), city: v(`${p}-sCity`), contact: v(`${p}-sContact`), idChecked: vc(`${p}-sId`) };
     it.notes = v(`${p}-notes`);
     if (mode === 'edit') {
-        if (status === 'sold') {
-            it.sellPrice = vn(`${p}-sellPrice`); it.sellDate = v(`${p}-sellDate`);
+        if (status === 'sold' || status === 'pending') {
+            it.sellPrice = vn(`${p}-sellPrice`);
+            it.sellDate = status === 'sold' ? v(`${p}-sellDate`) : null;
+            it.shipDate = isValidDate(v(`${p}-shipDate`)) ? v(`${p}-shipDate`) : null;
+            it.outCarrier = v(`${p}-outCarrier`) || 'DHL'; it.outTracking = v(`${p}-outTracking`);
             it.sellPlatform = v(`${p}-sellPlatform`); it.sellPayment = v(`${p}-sellPayment`);
             it.sellShipping = vn(`${p}-sellShipping`); it.sellFees = vn(`${p}-sellFees`);
             it.buyer = { name: v(`${p}-bName`), street: v(`${p}-bStreet`), city: v(`${p}-bCity`), email: v(`${p}-bEmail`) };
-            if (inBusiness(it.sellDate)) ensureInvoiceNr(it);
+            if (inBusiness(it.sellDate || it.shipDate)) ensureInvoiceNr(it);
         }
     }
     return null;
@@ -1467,7 +1524,7 @@ function itemTags(it, phase) {
 
 function matches(it, term) {
     if (!term) return true;
-    return [it.name, it.notes, it.condition, it.tracking, it.imei, it.ankaufNr, it.invoiceNr, it.seller.name, it.buyer.name, it.sellPlatform, it.buyPlatform].some(x => String(x || '').toLowerCase().includes(term));
+    return [it.name, it.notes, it.condition, it.tracking, it.outTracking, it.imei, it.ankaufNr, it.invoiceNr, it.seller.name, it.buyer.name, it.sellPlatform, it.buyPlatform].some(x => String(x || '').toLowerCase().includes(term));
 }
 
 function renderTransit() {
@@ -1584,10 +1641,68 @@ function renderSold() {
     }).join('');
 }
 
+function renderPendingSales() {
+    const term = v('search-pending').toLowerCase();
+    const all = state.items.filter(i => i.status === 'pending');
+    const list = all.filter(i => matches(i, term)).sort((a, b) => (a.shipDate || '').localeCompare(b.shipDate || ''));
+    $('pending-count-badge').textContent = all.length;
+    const dot = $('nav-dot-pending'); dot.textContent = all.length; dot.classList.toggle('show', all.length > 0);
+    $('pending-sub').textContent = all.length ? `Offen: ${fmt(sum(all, i => i.sellPrice))}  ·  Gewinn ${fmtSigned(sum(all, itemProfit))}` : 'Versendet, Geld noch nicht da';
+    if (!list.length) { $('pending-list').innerHTML = `<div class="empty-state"><div class="empty-icon">⏳</div>Nichts offen.<br><span style="font-size:0.78rem;">Im Lager bei Verkauf „Versendet, Geld offen“ wählen.</span></div>`; return; }
+    $('pending-list').innerHTML = list.map(i => {
+        const d = daysBetween(i.shipDate);
+        const col = d > 14 ? 'var(--red)' : d > 7 ? 'var(--orange)' : 'var(--accent)';
+        const p = itemProfit(i);
+        return `<div class="item-card is-pending">
+            <div class="item-card-top">
+                <div class="item-name" onclick="openDetail(${i.id})">${esc(i.name)}${i.buyer.name ? `<div class="item-cond">an ${esc(i.buyer.name)}</div>` : ''}</div>
+                <div class="item-age"><div class="item-age-label">Wartet</div><div class="item-age-val" style="color:${col};">${d}d</div></div>
+            </div>
+            <div class="tags">${i.invoiceNr ? `<span class="tag tag-blue">${esc(i.invoiceNr)}</span>` : ''}${i.sellPlatform ? `<span class="tag">${esc(i.sellPlatform)}</span>` : ''}${i.sellPayment ? `<span class="tag">${esc(i.sellPayment)}</span>` : ''}</div>
+            ${i.outTracking ? getTrackingHTML(i.outCarrier, i.outTracking) : ''}
+            ${i.notes ? `<div class="info-block notes-block">${esc(i.notes)}</div>` : ''}
+            <div class="stat-grid">
+                <div><span class="stat-label">Erwartet</span><span class="stat-val c-accent">${fmt(i.sellPrice)}</span></div>
+                <div><span class="stat-label">Gewinn</span><span class="stat-val" style="color:${p >= 0 ? 'var(--green)' : 'var(--red)'}">${fmtSigned(p)}</span></div>
+                <div><span class="stat-label">Versendet</span><span class="stat-val">${fmtD(i.shipDate)}</span></div>
+            </div>
+            <div class="btn-row">
+                <button class="btn btn-green" onclick="openPaidModal(${i.id})">✓ Geld erhalten</button>
+                <button class="btn btn-icon btn-ghost" onclick="openDetail(${i.id})" aria-label="Details">${ICON.info}</button>
+                <button class="btn btn-icon btn-ghost" onclick="openEditModal(${i.id})" aria-label="Bearbeiten">${ICON.edit}</button>
+            </div></div>`;
+    }).join('');
+}
+function openPaidModal(id) {
+    const it = getItem(id); if (!it) return;
+    ui.modalItemId = it.id;
+    $('paid-title').textContent = `Geld erhalten: ${it.name}`;
+    $('paid-amount').value = it.sellPrice || ''; $('paid-date').value = today(); $('paid-fees').value = it.sellFees || '';
+    openModal('modal-paid');
+}
+function confirmPaid() {
+    const it = getItem(ui.modalItemId); if (!it) return;
+    const amount = vn('paid-amount'), date = v('paid-date');
+    if (v('paid-amount') === '' || !isValidDate(date)) { showToast('Betrag und Datum angeben.', 'var(--red)'); return; }
+    if (it.shipDate && date < it.shipDate && !confirm('Geldeingang liegt vor dem Versanddatum. Trotzdem so buchen?')) return;
+    Object.assign(it, { status: 'sold', sellPrice: amount, sellDate: date, sellFees: vn('paid-fees') });
+    if (inBusiness(date)) ensureInvoiceNr(it);
+    closeModal('modal-paid'); closeModal('modal-detail'); save();
+    showSoldDone(it);
+}
+function backToStock(id) {
+    const it = getItem(id); if (!it) return;
+    if (!confirm(`„${it.name}“ zurück ins Lager? (z.B. Käufer abgesprungen oder Rücksendung)${it.invoiceNr ? `\n\nRechnungsnummer ${it.invoiceNr} bleibt am Gerät gespeichert.` : ''}`)) return;
+    it.status = 'inventory'; it.sellDate = null;
+    it.notes = (it.notes ? it.notes + ' | ' : '') + `Zurück ins Lager ${fmtD(today())}`;
+    closeModal('modal-detail'); save();
+    showToast('Zurück im Lager', 'var(--green)');
+}
+
 // ════════════════════════════════════════════
 //  GERÄT: Details, Bearbeiten, Aktionen
 // ════════════════════════════════════════════
-const STATUS_BADGE = { transit: ['badge-orange', 'Unterwegs'], inventory: ['badge-green', 'Im Lager'], sold: ['badge-accent', 'Verkauft'], scam: ['badge-red', 'Ausfall'] };
+const STATUS_BADGE = { transit: ['badge-orange', 'Unterwegs'], inventory: ['badge-green', 'Im Lager'], pending: ['badge-accent', 'Pending'], sold: ['badge-muted', 'Verkauft'], scam: ['badge-red', 'Ausfall'] };
 function getItem(id) { return state.items.find(i => i.id === Number(id)); }
 
 function kvRows(rows) { return `<div class="kv">${rows.filter(r => r[1] !== '' && r[1] != null).map(([k, val]) => `<div class="k">${esc(k)}</div><div class="v">${val}</div>`).join('')}</div>`; }
@@ -1643,6 +1758,19 @@ async function openDetail(id, keepScroll) {
         const before = startDate() && it.sellDate < startDate();
         h += before ? `<div class="info-block muted-block">Privatverkauf vor Gewerbebeginn, keine Rechnung nötig.</div>` : `<div class="btn-row"><button class="btn btn-outline-blue btn-sm" onclick="makeInvoicePdf(${it.id})">Rechnung PDF</button></div>`;
         h += `<div class="d-section-title" style="margin-top:14px;">Belege Verkauf</div><div class="thumbs" id="d-thumbs-sale"></div></div>`;
+    } else if (it.status === 'pending') {
+        h += `<div class="d-section"><div class="d-section-title">Verkauf: Geld offen <span class="mono">${esc(it.invoiceNr || '')}</span></div>`;
+        if (it.outTracking) h += getTrackingHTML(it.outCarrier, it.outTracking);
+        h += kvRows([
+            ['Versendet', `${fmtD(it.shipDate)}  <span class="c-muted">(${daysBetween(it.shipDate)} Tage)</span>`], ['Erwartet', `<span class="mono c-accent">${fmt(it.sellPrice)}</span>`],
+            ['Plattform', esc(it.sellPlatform)], ['Zahlung per', esc(it.sellPayment)],
+            ['Versand', it.sellShipping ? `<span class="mono">${fmt(it.sellShipping)}</span>` : ''], ['Gebühren', it.sellFees ? `<span class="mono">${fmt(it.sellFees)}</span>` : ''],
+            ['Käufer', b.name ? `${esc(b.name)}${b.street ? '<br>' + esc(b.street) : ''}${b.city ? '<br>' + esc(b.city) : ''}${b.email ? `<br><span class="c-muted">${esc(b.email)}</span>` : ''}` : '<span class="c-muted">nicht erfasst</span>'],
+            ['Gewinn erwartet', `<span class="mono">${fmtSigned(itemProfit(it))}</span>`],
+        ]);
+        h += `<div class="btn-row"><button class="btn btn-green" onclick="openPaidModal(${it.id})">✓ Geld erhalten</button><button class="btn btn-outline-blue" onclick="makeInvoicePdf(${it.id})">Rechnung PDF</button></div>
+              <div class="btn-row"><button class="btn btn-ghost btn-sm" onclick="backToStock(${it.id})">↩ Zurück ins Lager</button><button class="btn btn-danger btn-sm" onclick="openScamModal(${it.id})">Ausfall</button></div>`;
+        h += `<div class="d-section-title" style="margin-top:14px;">Belege Verkauf</div><div class="thumbs" id="d-thumbs-sale"></div></div>`;
     } else if (it.status === 'scam') {
         h += `<div class="d-section"><div class="info-block" style="background:var(--red-dim);border-left:2px solid var(--red);color:var(--red);">Ausfall: Verlust ${fmt(itemLoss(it))}</div></div>`;
     } else {
@@ -1655,7 +1783,7 @@ async function openDetail(id, keepScroll) {
     if (!$('modal-detail').classList.contains('open')) openModal('modal-detail');
     sheet.scrollTop = st;
     await renderThumbs('d-thumbs-buy', it.id, 'buy');
-    if (it.status === 'sold') await renderThumbs('d-thumbs-sale', it.id, 'sale');
+    if (it.status === 'sold' || it.status === 'pending') await renderThumbs('d-thumbs-sale', it.id, 'sale');
 }
 
 function openEditModal(id) {
@@ -1689,15 +1817,27 @@ function openSellModal(id) {
     ui.modalItemId = it.id;
     $('modal-sell-title').textContent = `Verkauf: ${it.name}`;
     $('sell-body').innerHTML =
-        frow(fi('sell-price', 'Verkaufspreis (€)', it.targetPrice || '', { type: 'number', ph: '0,00', on: 'updateSellPreview()' }), fi('sell-date', 'Datum (Geld erhalten)', today(), { type: 'date' }))
+        `<div class="seg" id="sell-mode"><button data-v="paid" onclick="setSellMode('paid')">💶 Geld schon da</button><button data-v="pending" onclick="setSellMode('pending')">📦 Versendet, Geld offen</button></div>`
+        + frow(fi('sell-price', 'Verkaufspreis (€)', it.targetPrice || '', { type: 'number', ph: '0,00', on: 'updateSellPreview()' }), fi('sell-date', 'Datum (Geld erhalten)', today(), { type: 'date' }))
+        + `<div class="form-block" id="sell-out-wrap"><label>Versand an Käufer: Carrier & Sendungsnummer</label>
+            <div style="display:grid;grid-template-columns:128px 1fr;gap:8px;"><select id="sell-outCarrier">${opt(carrierOpts, state.meta.lastOutCarrier || 'DHL')}</select>
+            <input type="text" id="sell-outTracking" placeholder="Sendungsnummer (optional)" autocomplete="off"></div></div>`
         + frow(fsel('sell-platform', 'Verkauft über', PLATFORMS, state.meta.lastSellPlatform || '', { blank: 'Bitte wählen' }), fsel('sell-payment', 'Zahlung per', PAYMENTS, state.meta.lastSellPayment || '', { blank: 'Bitte wählen' }))
         + frow(fi('sell-shipping', 'Versand (du zahlst)', '', { type: 'number', ph: '0,00', on: 'updateSellPreview()' }), fi('sell-fees', 'Gebühren (€)', '', { type: 'number', ph: '0,00', on: 'updateSellPreview()' }))
         + `<div class="profit-preview" id="sell-preview"><span class="label">Gewinn</span><span class="val" id="sell-preview-val">–</span></div>`
         + `<details class="fold"><summary>Käufer (für Rechnung) <span class="tag fold-badge">optional</span></summary>
             ${fi('sell-bName', 'Name', '', { ph: 'Vor und Nachname' })}${fi('sell-bStreet', 'Straße & Nr.', '')}${fi('sell-bCity', 'PLZ & Ort', '')}${fi('sell-bEmail', 'E-Mail', '', { type: 'email' })}
             <div class="hint" style="margin:-6px 0 14px;">Bei Rechnungen über 250 € gehören Name und Anschrift des Käufers drauf.</div></details>`;
+    setSellMode(state.meta.lastSellMode || 'paid');
     updateSellPreview();
     openModal('modal-sell');
+}
+function setSellMode(m) {
+    ui.sellMode = m;
+    setSeg('sell-mode', m);
+    $('sell-out-wrap').style.display = m === 'pending' ? 'block' : 'none';
+    $('sell-date').previousElementSibling.textContent = m === 'pending' ? 'Versendet am' : 'Datum (Geld erhalten)';
+    document.querySelector('#modal-sell .btn-green').textContent = m === 'pending' ? 'Versand buchen 📦' : 'Verkauf buchen ✓';
 }
 function updateSellPreview() {
     const it = getItem(ui.modalItemId); if (!it) return;
@@ -1710,6 +1850,20 @@ function confirmSell() {
     const price = vn('sell-price'), date = v('sell-date');
     if (v('sell-price') === '' || !isValidDate(date)) { showToast('Preis und Datum angeben!', 'var(--red)'); return; }
     const it = getItem(ui.modalItemId); if (!it) return;
+    state.meta.lastSellMode = ui.sellMode;
+    if (ui.sellMode === 'pending') {
+        Object.assign(it, {
+            status: 'pending', sellPrice: price, sellDate: null, shipDate: date, sellPlatform: v('sell-platform'), sellPayment: v('sell-payment'),
+            sellShipping: vn('sell-shipping'), sellFees: vn('sell-fees'), outCarrier: v('sell-outCarrier') || 'DHL', outTracking: v('sell-outTracking'),
+            buyer: { name: v('sell-bName'), street: v('sell-bStreet'), city: v('sell-bCity'), email: v('sell-bEmail') },
+        });
+        if (inBusiness(date)) ensureInvoiceNr(it);
+        state.meta.lastSellPlatform = it.sellPlatform; state.meta.lastSellPayment = it.sellPayment; state.meta.lastOutCarrier = it.outCarrier;
+        closeModal('modal-sell'); closeModal('modal-detail'); save();
+        showToast(`📦 Versendet, warte auf ${fmt(price)}`, 'var(--accent)');
+        switchTab('tab-pending');
+        return;
+    }
     Object.assign(it, {
         status: 'sold', sellPrice: price, sellDate: date, sellPlatform: v('sell-platform'), sellPayment: v('sell-payment'),
         sellShipping: vn('sell-shipping'), sellFees: vn('sell-fees'),
@@ -1718,6 +1872,10 @@ function confirmSell() {
     if (inBusiness(date)) ensureInvoiceNr(it);
     state.meta.lastSellPlatform = it.sellPlatform; state.meta.lastSellPayment = it.sellPayment;
     closeModal('modal-sell'); closeModal('modal-detail'); save();
+    showSoldDone(it);
+}
+function showSoldDone(it) {
+    const date = it.sellDate;
     const p = itemProfit(it);
     $('sold-done-body').innerHTML = `<div class="kpi-card ${p >= 0 ? 'kpi-hero' : 'kpi-danger'}" style="margin-bottom:14px;"><div class="kpi-title">${esc(it.name)}</div><div class="kpi-val ${p >= 0 ? 'c-green' : 'c-red'}">${fmtSigned(p)}</div><div class="kpi-sub">${it.invoiceNr ? 'Rechnungsnummer ' + esc(it.invoiceNr) + '. ' : ''}Lege einen Beleg ab: Rechnung als PDF für den Käufer oder Screenshot der Zahlung.</div></div>`;
     $('sold-done-invoice').onclick = () => makeInvoicePdf(it.id);
@@ -1875,6 +2033,8 @@ function computeTodos() {
     if (noImei.length) T.push({ k: 'imei', ico: '#', label: `${noImei.length} Gerät${noImei.length > 1 ? 'e' : ''} ohne IMEI / Seriennummer`, ids: noImei.map(i => i.id), kind: 'item' });
     if (noBuyBeleg.length) T.push({ k: 'buybeleg', ico: '📎', label: `${noBuyBeleg.length} ${noBuyBeleg.length > 1 ? 'Ankäufe' : 'Ankauf'} ohne Beleg`, ids: noBuyBeleg.map(i => i.id), kind: 'item' });
     if (noSaleBeleg.length) T.push({ k: 'salebeleg', ico: '🧾', label: `${noSaleBeleg.length} ${noSaleBeleg.length > 1 ? 'Verkäufe' : 'Verkauf'} ohne Rechnung / Beleg`, ids: noSaleBeleg.map(i => i.id), kind: 'item' });
+    const late = state.items.filter(i => i.status === 'pending' && daysBetween(i.shipDate) > 14);
+    if (late.length) T.push({ k: 'late', ico: '⏳', label: `${late.length} ${late.length > 1 ? 'Verkäufe warten' : 'Verkauf wartet'} seit über 14 Tagen auf Geld`, ids: late.map(i => i.id), kind: 'item' });
     if (noExpBeleg.length) T.push({ k: 'expbeleg', ico: '💸', label: `${noExpBeleg.length} Ausgabe${noExpBeleg.length > 1 ? 'n' : ''} ohne Beleg`, ids: noExpBeleg.map(x => x.id), kind: 'exp' });
     const lb = state.meta.lastBackup;
     const hasData = state.items.length + state.expenses.length > 0;
@@ -1901,7 +2061,7 @@ function openTodoList(k) {
     if (t.kind === 'exp') {
         $('list-body').innerHTML = t.ids.map(id => { const x = state.expenses.find(e => e.id === id); return `<div class="row tap" onclick="closeModal('modal-list');openEntryEdit('exp',${id})"><div class="r-main"><div class="r-title">${esc(x.desc || EXP_CATS[x.cat].label)}</div><div class="r-sub">${esc(x.nr)} · ${fmtD(x.date)}</div></div><div class="r-val">${fmt(x.amount)}</div></div>`; }).join('');
     } else {
-        $('list-body').innerHTML = t.ids.map(id => { const i = getItem(id); return `<div class="row tap" onclick="closeModal('modal-list');openDetail(${id})"><div class="r-main"><div class="r-title">${esc(i.name)}</div><div class="r-sub">${esc(i.ankaufNr || i.invoiceNr || '')} · ${fmtD(k === 'salebeleg' ? i.sellDate : i.buyDate)}</div></div><span class="chev c-muted">›</span></div>`; }).join('');
+        $('list-body').innerHTML = t.ids.map(id => { const i = getItem(id); return `<div class="row tap" onclick="closeModal('modal-list');openDetail(${id})"><div class="r-main"><div class="r-title">${esc(i.name)}</div><div class="r-sub">${esc(i.ankaufNr || i.invoiceNr || '')} · ${fmtD(k === 'salebeleg' ? i.sellDate : k === 'late' ? i.shipDate : i.buyDate)}</div></div><span class="chev c-muted">›</span></div>`; }).join('');
     }
     openModal('modal-list');
 }
@@ -1931,6 +2091,11 @@ function renderDashboard() {
     if (!c.taxNo) missing.push('Steuernummer');
     $('dash-setup').innerHTML = missing.length ? `<div class="setup-banner" onclick="switchTab('tab-sys')"><div class="sb-ico">🏢</div><div><div class="sb-t">Gewerbe einrichten</div><div class="sb-d">Noch offen: ${missing.join(', ')}. Brauchst du für Rechnungen und eine saubere EÜR.</div></div></div>` : '';
     renderTodos();
+
+    // Pending
+    const pend = state.items.filter(i => i.status === 'pending');
+    const oldest = pend.length ? Math.max(...pend.map(i => daysBetween(i.shipDate))) : 0;
+    $('dash-pending').innerHTML = pend.length ? `<div class="pending-banner" onclick="switchTab('tab-pending')"><div style="font-size:1.4rem;">⏳</div><div><div class="sb-t" style="font-weight:700;font-size:0.9rem;">${pend.length} ${pend.length > 1 ? 'Verkäufe warten' : 'Verkauf wartet'} auf Geld</div><div class="c-sub" style="font-size:0.75rem;margin-top:2px;">ältester seit ${oldest} ${oldest === 1 ? 'Tag' : 'Tagen'} · Gewinn ${fmtSigned(sum(pend, itemProfit))}</div></div><div class="pb-val">${fmt(sum(pend, i => i.sellPrice))}</div></div>` : '';
 
     // Monat
     const sel = $('dash-month-select');
@@ -2251,6 +2416,7 @@ function renderAll() {
     renderDashboard();
     renderTransit();
     renderInventory();
+    renderPendingSales();
     renderSold();
     if (ui.tab === 'tab-books') renderBooks();
     if (ui.tab === 'tab-sys' && !document.activeElement?.closest?.('#sys-content')) renderSys();
@@ -2494,6 +2660,7 @@ function buildInvoicePdf(o) {
     y = doc.para(PM, y, taxNote, PR - PM, { size: 9.5, bold: true });
     y += 8;
     if (o.paidDate) y = doc.para(PM, y, `Betrag ${o.payment ? 'per ' + o.payment + ' ' : ''}erhalten am ${fmtD(o.paidDate)}. Vielen Dank für den Kauf!`, PR - PM, { size: 9.5 });
+    else y = doc.para(PM, y, `Zahlbar sofort ohne Abzug${o.payment ? ' per ' + o.payment : ''}${state.settings.company.iban ? ' auf das unten genannte Konto' : ''}. Vielen Dank für den Kauf!`, PR - PM, { size: 9.5 });
     if (state.settings.invoiceNote) { y += 10; y = doc.para(PM, y, state.settings.invoiceNote, PR - PM, { size: 8.5, color: C_GREY }); }
     pdfFooter(doc);
     return doc.build();
@@ -2501,9 +2668,9 @@ function buildInvoicePdf(o) {
 
 function invoiceDataForItem(it) {
     return {
-        nr: it.invoiceNr, date: it.invoiceDate || today(), deliveryDate: it.sellDate, customer: it.buyer,
+        nr: it.invoiceNr, date: it.invoiceDate || today(), deliveryDate: it.shipDate || it.sellDate, customer: it.buyer,
         lines: [{ title: it.name, details: [it.imei ? 'IMEI / Seriennummer: ' + it.imei : '', it.condition ? 'Zustand: ' + it.condition : '', 'Gebrauchtware'].filter(Boolean), amount: it.sellPrice }],
-        refund: itemAdjOut(it), payment: it.sellPayment, paidDate: it.sellDate,
+        refund: itemAdjOut(it), payment: it.sellPayment, paidDate: it.status === 'sold' ? it.sellDate : null,
     };
 }
 function invoiceDataForIncome(x) {
@@ -2516,7 +2683,7 @@ function taxNoGate() {
 }
 
 function makeInvoicePdf(id) {
-    const it = getItem(id); if (!it || it.status !== 'sold') return;
+    const it = getItem(id); if (!it || (it.status !== 'sold' && it.status !== 'pending')) return;
     if (!checkCompany()) return;
     if (it.sellPrice > 250 && !taxNoGate()) return;
     if (it.sellPrice > 250 && (!it.buyer.name || !it.buyer.street || !it.buyer.city)) {
