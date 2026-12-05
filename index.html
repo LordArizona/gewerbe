@@ -9,12 +9,27 @@
     <meta name="apple-mobile-web-app-title" content="Resell Pro">
     <title>Resell Pro</title>
 
-    <link rel="manifest" href="./manifest.json">
-    <link rel="apple-touch-icon" href="./icon-192.png">
     <meta name="theme-color" content="#09090b">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAkFBMVEUixV4ixF0hwFwhu1ogtFceqVEcmksbkkcah0M7gvYZgkAYfD4XbjgWajYVYDETUywRRyYPPCEOLxwNJhgMHRQLGBIOERwOERsKEQ8OEBoNEBkKEA4NDxgNDxcKDw4MDhYMDhUKDg0MDRQLDRMJDQ0LDBILDBEJDAwKCxAKCw8JCwwKCg4JCg0JCgwJCQwJCQurW8dDAAAD80lEQVR42u3cW3ebMAwAYBMIISEJ12zdrVu3bt26Zf7//26YvAQWILIFls6RntPqawq2kXRQb9p4a+KdifcmPpr4ZOKziS8mvpr4ZuK7iR8mfrbxy8RvE39M/DWh5wzF0HxBMzO3aG5mg2ZnbtD8zFoxNF/QzMwtmpvZoNmZGzQ/s1YMzRc0M3OL5mY2aHbmBs3PrBVD8wXNzNyiuZkNmp25QfMza8XQfEEzM7dobmaDZmdu0G7mrV04ol3MW5dwRduZt47hhvZjdmArj2ZrtfJptlUrr2ZLtfJrtlMrV7PVV+X4C5Tb+my9ajmivZjd1Mpi78bZjF3RlueNyct1e9cn7dC2Z6S7zRMftUFDz6IW5vEPW6DB52cCaPiZH35JY1/UCv6cMp4LsO05oYHPVjhPH45o6PMgBTT4GZYAGv7cTQQNqxXQQAPrGyTQ0JoMBTS4jkQADa99EUHD6nU00MAaIwk0tC5KAQ2u5RJAw+vPRNCwmjkNNLDOTwIN7U1QQIP7KQTQ8B4QFTSob0UEDeu10UAD+4Mk0NCeJgU0uA9LAA3vHRNBw/rdNNDAHj0JNHSu4L5c5/KYxutwtYrWcZpVZ1w0eBbinlxlGqlORIcKEQ2f35jOVcTqRsQFKho2czKV65SogdhUeGjgnMxEriJSg3FAQ0Nne8Zz5Su1ABo8jzSaKwvUAmj4DNVYrmLUjIqGzX2N5KojtRQaOKs2nOult9QFSVaenj/UxTEOkNHQ+brhXFmXvKuv/gf7EBMNngkczPXQuTjCvLd87/DQ8DnGwVyHa/Oq/H81DDHROIezx/Aand/4ySrDQyOdKPNrczLr0RQ+4zqUa3N9E1bzorHO7nUA/KId0CgPHImaipQcugqmzDcvF7/odPKLTshdHvVqEl2SQ+8nzTG5G/EUTqILiquHOUlfIyvNYMnr74cnQQt6+JquNfdtfEMTPb6NFzTRKXxjIb6NFzTRo9v4muaNOL6N55SXPH0K7lkxiKG7617BBN3ZXqJbm2KZkUO/dgpM8cOMxRrETlreXZ97e3md4JXFENHnbtE0PD7NVYDE7FmWve08SvPq9PLYlHo3uKVe1EbrUS1TVMftDu84oh9jhmj9tGOIbkrrAUO0Ltazt5lnGNN4zqKZG/qzzJa85knvwSDaVyQPTL07sjju4igMZhlSWXCKR9CCFrSgBS1oQQta0IIWtKAFLWhBO6K3SOZF0BoZrRdF+3u32NKvjcP4y5X2o94ujtaIbybUPtBe3gGp/ar1gmjt972m2qdaL4zWPt/Vq72p7TM7oN3YLnmd0PZut6SuaC8haEELWtCCFrSgBS1oQQta0IIWtKAFfUf8A0FJEVhCdeShAAAAAElFTkSuQmCC">
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAkFBMVEUixV4ixF0hwFwhu1ogtFceqVEcmksbkkcah0M7gvYZgkAYfD4XbjgWajYVYDETUywRRyYPPCEOLxwNJhgMHRQLGBIOERwOERsKEQ8OEBoNEBkKEA4NDxgNDxcKDw4MDhYMDhUKDg0MDRQLDRMJDQ0LDBILDBEJDAwKCxAKCw8JCwwKCg4JCg0JCgwJCQwJCQurW8dDAAAD80lEQVR42u3cW3ebMAwAYBMIISEJ12zdrVu3bt26Zf7//26YvAQWILIFls6RntPqawq2kXRQb9p4a+KdifcmPpr4ZOKziS8mvpr4ZuK7iR8mfrbxy8RvE39M/DWh5wzF0HxBMzO3aG5mg2ZnbtD8zFoxNF/QzMwtmpvZoNmZGzQ/s1YMzRc0M3OL5mY2aHbmBs3PrBVD8wXNzNyiuZkNmp25QfMza8XQfEEzM7dobmaDZmdu0G7mrV04ol3MW5dwRduZt47hhvZjdmArj2ZrtfJptlUrr2ZLtfJrtlMrV7PVV+X4C5Tb+my9ajmivZjd1Mpi78bZjF3RlueNyct1e9cn7dC2Z6S7zRMftUFDz6IW5vEPW6DB52cCaPiZH35JY1/UCv6cMp4LsO05oYHPVjhPH45o6PMgBTT4GZYAGv7cTQQNqxXQQAPrGyTQ0JoMBTS4jkQADa99EUHD6nU00MAaIwk0tC5KAQ2u5RJAw+vPRNCwmjkNNLDOTwIN7U1QQIP7KQTQ8B4QFTSob0UEDeu10UAD+4Mk0NCeJgU0uA9LAA3vHRNBw/rdNNDAHj0JNHSu4L5c5/KYxutwtYrWcZpVZ1w0eBbinlxlGqlORIcKEQ2f35jOVcTqRsQFKho2czKV65SogdhUeGjgnMxEriJSg3FAQ0Nne8Zz5Su1ABo8jzSaKwvUAmj4DNVYrmLUjIqGzX2N5KojtRQaOKs2nOult9QFSVaenj/UxTEOkNHQ+brhXFmXvKuv/gf7EBMNngkczPXQuTjCvLd87/DQ8DnGwVyHa/Oq/H81DDHROIezx/Aand/4ySrDQyOdKPNrczLr0RQ+4zqUa3N9E1bzorHO7nUA/KId0CgPHImaipQcugqmzDcvF7/odPKLTshdHvVqEl2SQ+8nzTG5G/EUTqILiquHOUlfIyvNYMnr74cnQQt6+JquNfdtfEMTPb6NFzTRKXxjIb6NFzTRo9v4muaNOL6N55SXPH0K7lkxiKG7617BBN3ZXqJbm2KZkUO/dgpM8cOMxRrETlreXZ97e3md4JXFENHnbtE0PD7NVYDE7FmWve08SvPq9PLYlHo3uKVe1EbrUS1TVMftDu84oh9jhmj9tGOIbkrrAUO0Ltazt5lnGNN4zqKZG/qzzJa85knvwSDaVyQPTL07sjju4igMZhlSWXCKR9CCFrSgBS1oQQta0IIWtKAFLWhBO6K3SOZF0BoZrRdF+3u32NKvjcP4y5X2o94ujtaIbybUPtBe3gGp/ar1gmjt972m2qdaL4zWPt/Vq72p7TM7oN3YLnmd0PZut6SuaC8haEELWtCCFrSgBS1oQQta0IIWtKAFfUf8A0FJEVhCdeShAAAAAElFTkSuQmCC">
+    <link rel="manifest" id="app-manifest">
+    <script>
+    // Manifest steckt direkt in dieser Datei, eine manifest.json braucht es nicht mehr
+    (function () {
+        var icon = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAMAAADDpiTIAAAAkFBMVEUixV4iwlwhvVogt1ggtFcfrlQepE8cmUoaikQ7gvYYeT0XbjgWaDUWZzUVZzQUXzETVi0SSScQPyMOMh0NJhgLGBIOERwOERsKEQ8OEBoNEBkKEA4NDxgNDxcKDw4MDhYMDhUKDg0MDRQLDRMJDQ0LDBILDBEJDAwKCxAKCw8JCwwKCg4JCg0JCgsJCQwJCQsHd8ZbAAAM4UlEQVR42u3d7XbjSBWF4ZK/LWdasiVBIBAIZCbQYOr+746GnjWrDZ2MnEg++9R59/+ZOGc/rchSqZR+c5nfXuR3l/n9Rf5wmT9e5E+X+fNF/nKZv17kx4v8dJm/XeTvl/nHRf55mX9dJJOfk+gfAPQPAPoHAP1HB0D/sQHQf2wA9B8bAP3HBkD/sQHQf2wA9B8bAP3HBkD/sQHQf2wA9A8A+gcA/QOA/qMDoP/YAOg/NgD6jw2A/mMDoP/YAOg/NgD6jw2A/mMDoP/YAOg/NgD6BwD9A4D+AUD/4QHQf2wA9B8bAP3HBkD/sQHQf2wA9B8bAP3HBkD/sQHQf2wA9B8bAP3HBkD/AKB/ANA/AOg/OgD6jw2A/mMDoP/YAOg/NgD6jw2A/mMDoP/YAOg/NgD6jw2A/mMDoH8A0D8A6B8A9B8eAP3HBkD/sQHQf2wA9B8bAP3HBkD/sQHQf2wA9B8bgMv+92rxC8Bd/3vdeATgq/+9fpwBcNX/3kf8ApDuf+8pPgEo97/3FocAhPvfe4w3APQfUUBy0P/ebxwBoP+YAhL9xxaQxPvf+48HAPQfVkCi/9gCEv3HFpDoP7aARP+xBST6jy0g8f0fAPQfWECi/9gCEv3HFpC4/wsA+g8sIPntX2qObgUkn+v/JI+mngH46l/2sprDT578rf+WvrvqE4Cn/uXXWDn7+Env+R/vC23dAfD0/FfOzgUIAqD/0AKSp+d/c/YvQBsA/YcTkNT2fyjkuXuXACT2/wCAGQDx/V/mvk5/qx8qC0B9/x+D+uf5saIARPb/Uut/hh+sCUBl/7epx2Z3F98XAJn9/+QOANP/aEUA+vs/2vU/+c8WBOBg/8+CAOzlAAjt/wsAAwBK+z8LngIUfhKQtPb/BsDNAWjt/z75zCwXc3sEYL3/PwBsAZi//0HqRsBcP1oXgP37P2aYmd3TPO4ACLz/ZZaZWT3M5Q2Awvt/inofizMAEu9/AoAZAI33fwHACoDI+98AYARA5f1/ALABIPP+RwCYANB5/ycALAAIvf8VAAYAlN7/C4DbA5B6/zMAbg5A6/3fALAFYP7+dwCYAjDvHwCmAOz7B4AlAIH+AWAIQKF/ANgBkOgfAGYANPoHgBUAkf4BYARApX8A2ACQ6R8AJgB0+geABQCh/gFgAECpfwDcHoBU/wAwBmDdPwBsAZj3DwBTAPb9A8ASgED/ADAEoNA/AOwASPQPADMAGv0DwAqASP8AMAKg0j8AbADI9A8AEwA6/QPAAoBQ/wAwAKDUPwBuD0CqfwBYAzDuHwDGAKz7B4AtAPP+AWAKwL5/AFgCEOgfAIYAFPoHgB0Aif4BYAZAo38AWAEQ6R8ARgBU+geADQCZ/gFgAkCnfwBYABDqHwAGAJT6B8DtAUj1DwBjANb9A8AWgHn/ADAFYN8/ACwBCPQPAEMACv0DwA6ARP8AMAOg0T8ArACI9A8AIwAq/QPABoBM/wAwAaDTPwAsAAj1DwADAEr9A+D2AKT6B4A1AOP+AWAMwLp/ANgCMO8fAKYA7PsHgCUAgf4BYAhAoX8A2AGQ6B8AZgA0+geAFQCR/gFgBEClf6OZDd2xOey2m/V6uaiqxXK93uzqu/bUn4MAkOn/5jM7d229XabXstjWbXcuHoBO/zed2blrdq93/42CXdMVDUCo/9vN7NzVqzQ+6/r0UioApf5vNbPusE7XZll3RQKQ6v8mM/t83Kb3ZdPeFw7Auv8bzOy+Waf3Z3EYSgZg3v/sM3tul+ljqeq+WAD2/c88s/NxnSbIri8TgED/886s36ZpUo37Q+AMgEL/c87spanSZFmeigMg0f+MM+s3acr8UBoAjf7nm1lbJQC8AUCk/7lm9lynBIA3AKj0P9PMhm0CwFsAZPqfZ2b9KgHgLQA6/c8ys26ZAPAWAKH+55hZt0gAeAuAUv8zzOw0S/8FAZDqf/qZzfPvv1wAxv1PPrM5zv9KBmDd/9QzGzYJAFcAMO9/4pk9bxMArgBg3//EMzskAFwBQKD/aWd2SgC4AoBC/5PObLj6AlC1rZtT1w8P5/uh705NvV3FASDR/5QzO195ArC5656+8zWi3S1CANDof8qZtVct8Di8vszr5bSrigcg0v+EMxuuuAK0ah9/5X/WbsoGoNL/hDPbjV/q3TyOWU+6KRiATP/Tzew0+RrfSwJFAdDpf7KZPY9d/1014x/+PTeLIgEI9T/ZzMaeAS6ve95v2BUIQKn/qWb2OPIAsO6v/YDHZWkApPqfambNXP3/sry8UAC5DAD3424Cr/r3fMSnulwAuRAA4w4AVZff/4xBkQByIQDO484A2vyBZWYlAsilABh3DWCXP7LQuEAAuRgAo+4CrYaPfM6+LQ5ALgZAP+oAcGSjyAsAuRwAo54D3LJT6AWAXA6Az6O+A3YA+BZALgjAae4zwAIB5JIA1CoHAD8AckkAnpYiZwB+AOSiABxFvgL4AZD9A9ilubN8LBZA9g+gn73/dJcBoAugnr3/agCALoBhMTuAOgNAF8Cn+f8C9ADQBfC4nL3/bQaALoB2/gPACQC6AM7r2fvfnAGgC+A4/wGgzQDQBbCd/yLQAwB0AXSiF4EAcKOZ7UQvAgHgNjO7wVXgOgNAF0CtehEIADeZ2Q2uAm8zAHQBfJK9CASAW8zscSV7EQgAt5hZq3sRCAAmM2tnrhQA4jNrZNYDAsBkZp/mPasDgPrM7lQeCQCAzcwOAADAfFf2AAAAAAAAAAAAACeBAOBrIAB8XggCQPBLwVwJDH4ziHsB5QGYY2Xo6hkAofcHaDgChN4fYHEPgND7Axw4Bwi9P0A1ACD0/gA13wJi7w/QAyD0/gA7rgPE3h/gBIDQ+wNsuBIYe3+AIwBC7w+w/gyA0PsDtNwMCr0/wLv3BAJAGfsD3HE7OPT+AIsBAKH3B6hZEBJ7f4AeAOW/MqZlSVixAJ4WM2/8AoASXht3AkCxAE5J5RAAAJOZPS9VXhwHAOGXR68fAFAqgP621/sAIDezUUsEqg993+9bAOgCGLdIaPP4/o/ZLX8AgC6Al9XM13yPVQKA8p/NT/Pe9//PM8gAUAYwjHtUoHrX5aD7/y5CAoD0ifPIQ8DiHZtFdF+XoQNAGsD9ciYB5/bnWw0A0P7q3Iy891tdd0Ww/+UbJgC0ATyMfl7o8DL6f/p0VyUAOLl4Nv6Boe3IK0Kfj9+iAoD61dPxDwxUdyPuC5yPl8cUAKgD6K9YMLxqfoXA0Gz+5z8BgPz9k+aahYDLw+t/CF5Ou+r//gMAyAN4vvKx0c1d9/S9uz677x5KAKB/B7W/+qmRals3p24YHs4PQ9+d2nr76l0FADi4hT7L1gEAcLSGogZAbACPWwCEBpCHNQBCA8j9EgChAeRuAYDQAPJpAYDQAGY6BgDAz1L6bgmA0AByvwJAaAB52AIgNID8XAMgNIAvu8ksABAawDfrOQEQEkA+NxMeBFYnAPh7onqyg8Di7p7Hw10+Un/cTPE+oXpgfwCveyq8tKsP19+zQYTnTTXu24/cIl4cBnYI8b6ryvn03nOBbXvPFjFFbKvTH64/DCzrnj2CytlX6dwdrjkbWNenz2wSVdjWeucva/7H3Chc7JqOXcIKBPD1QPBl8f/rChabuunObBNXLoCvGbpjc9htN+v1clFVi+VqvdnVd+2pP7NPYAgAmY0imRkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAmBkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBfAvqD+AQAAAET4G+DjVwEAADhuRv5NAAAAH2Pbl9I/AGIcArz8Hol/ObF/DQAAwMvk9kX0D4AIAhz9Dq4A7P33D4AAAlz9As4A7J33D4CPDnDvu38AfHyEe8f1C352hwCECTj85MnlHPeZjx0bgNw0HX5kYQAjx+kuGQChBWQAAAAAcQVkAIQWkAEQWkAGAAAAEFdABkBoARkAoQVkAIQWkAEQWkAGQGgBGQCRCaiPN2UERO7fA4BM/8EBuCXgYbQpIyBy/14AOCTgZK5uADgj4GaqjgD4MeBppL4AuCDga6DeAIgj8DdMjwA0FTido1sABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQAACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIAAgACAAIJb5N0Sy1BFJnax9AAAAAElFTkSuQmCC';
+        var base = location.href.split('#')[0].split('?')[0];
+        var m = { name: 'Resell Pro', short_name: 'Resell Pro', description: 'Reselling Business Manager mit Buchhaltung', lang: 'de',
+            start_url: base, scope: base.replace(/[^/]*$/, ''), display: 'standalone', orientation: 'portrait',
+            background_color: '#09090b', theme_color: '#09090b',
+            icons: [{ src: icon, sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: icon, sizes: '512x512', type: 'image/png', purpose: 'maskable' }] };
+        document.getElementById('app-manifest').href = 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(m));
+    })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap">
     <style>
         :root {
             --bg: #09090b;
@@ -38,10 +53,11 @@
             --border-strong: rgba(255,255,255,0.12);
             --radius: 14px;
             --radius-sm: 8px;
+            color-scheme: dark;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-        html { height: 100%; }
+        html { height: 100%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 
         body {
             background: var(--bg);
@@ -323,11 +339,13 @@
         .toast { position: fixed; top: calc(16px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%) translateY(-10px); background: var(--surface-3); border: 1px solid var(--border-strong); color: var(--text); padding: 12px 18px; border-radius: 10px; font-size: 0.85rem; font-weight: 600; z-index: 9999; opacity: 0; transition: all 0.25s ease; pointer-events: none; backdrop-filter: blur(10px); max-width: 90vw; text-align: center; }
         .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-        .modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); z-index: 5000; align-items: flex-end; }
+        .modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); z-index: 5000; align-items: flex-end; cursor: pointer; }
         .modal-backdrop.open { display: flex; }
         .modal-backdrop.stack { z-index: 5100; }
         .modal-backdrop.stack2 { z-index: 5200; }
-        .modal-sheet { background: var(--surface); border-top: 1px solid var(--border); border-radius: 20px 20px 0 0; padding: 20px 18px calc(20px + env(safe-area-inset-bottom)); width: 100%; max-height: 92vh; overflow-y: auto; -webkit-overflow-scrolling: touch; animation: slideUp 0.25s ease-out; }
+        .modal-backdrop.stack3 { z-index: 5300; }
+        #ask-text { white-space: pre-line; margin-top: -4px; }
+        .modal-sheet { background: var(--surface); border-top: 1px solid var(--border); border-radius: 20px 20px 0 0; padding: 20px 18px calc(20px + env(safe-area-inset-bottom)); width: 100%; max-height: 92vh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; animation: slideUp 0.25s ease-out; cursor: auto; }
         @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
         .modal-handle { width: 40px; height: 4px; background: var(--surface-3); border-radius: 2px; margin: 0 auto 18px; }
         .modal-title { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 14px; }
@@ -343,7 +361,27 @@
         .model-row { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 0.8rem; }
         .model-row:last-child { border-bottom: none; }
         .model-row .mono { font-size: 0.78rem; }
-        .file-input { display: none; }
+        .file-input { position: fixed; left: -9999px; top: 0; width: 1px; height: 1px; opacity: 0; }
+
+        /* Monatsziel */
+        .progress.goal > div { background: var(--accent); }
+        .progress.goal.done > div { background: var(--green); }
+        .goal-line { display: flex; justify-content: space-between; gap: 8px; font-size: 0.7rem; color: var(--text-muted); }
+
+        /* Hinweis: alte Verkaufsdaten am Gerät */
+        .stale-box { background: var(--orange-dim); border: 1px solid rgba(245,158,11,0.3); border-radius: var(--radius-sm); padding: 10px 12px; margin-bottom: 10px; font-size: 0.78rem; color: var(--text-sub); line-height: 1.45; }
+        .stale-box strong { color: var(--orange); }
+        .stale-box .btn-row { margin-top: 8px; }
+        .alert-banner { background: var(--red-dim); border: 1px solid rgba(239,68,68,0.35); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 14px; font-size: 0.8rem; color: var(--text-sub); line-height: 1.45; }
+        .alert-banner strong { color: var(--red); }
+
+        /* Datei Vorschau */
+        .pv-wrap { background: #3f3f46; border-radius: 10px; padding: 8px; margin-bottom: 12px; max-height: 64vh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+        .pv-page { display: block; width: 100%; height: auto; background: #fff; border-radius: 3px; box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+        .pv-page + .pv-page { margin-top: 8px; }
+        .pv-page text { white-space: pre; }
+        .pdf-frame { display: block; width: 100%; height: 60vh; border: none; border-radius: 10px; background: #fff; margin-bottom: 12px; }
+        .csv-pre { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px; margin-bottom: 12px; max-height: 50vh; overflow: auto; font-family: 'DM Mono', monospace; font-size: 0.68rem; color: var(--text-sub); white-space: pre; }
     </style>
 </head>
 <body>
@@ -355,8 +393,8 @@
 </div>
 
 <div class="toast" id="toast"></div>
-<input type="file" id="file-picker" class="file-input" accept="image/*,application/pdf" multiple>
-<input type="file" id="backup-picker" class="file-input" accept="application/json,.json,.txt">
+<input type="file" id="file-picker" class="file-input" accept="image/*,application/pdf" multiple tabindex="-1" aria-hidden="true">
+<input type="file" id="backup-picker" class="file-input" tabindex="-1" aria-hidden="true">
 
 <!-- ═══════════ NAV ═══════════ -->
 <nav class="nav-bar">
@@ -405,18 +443,20 @@
             </button>
         </div>
     </div>
+    <div id="dash-alert"></div>
     <div id="dash-setup"></div>
     <div id="dash-pending"></div>
     <div id="dash-todos"></div>
 
     <div class="section-label">
         Monatsanalyse
-        <select class="month-select" id="dash-month-select" onchange="renderDashboard()"></select>
+        <select class="month-select" id="dash-month-select" onchange="ui.dashMonth = this.value; renderDashboard()"></select>
     </div>
     <div class="kpi-grid" style="margin-bottom: 10px;">
         <div class="kpi-card kpi-full kpi-hero">
             <div class="kpi-title">Monats Gewinn (Deals)</div>
             <div class="kpi-val c-green" id="kpi-month-profit">0,00 €</div>
+            <div id="kpi-goal"></div>
             <div class="kpi-sub" id="kpi-month-net"></div>
         </div>
         <div class="kpi-card"><div class="kpi-title">Verkäufe</div><div class="kpi-val" id="kpi-month-sales">0</div></div>
@@ -568,17 +608,17 @@
     <div class="modal-title c-green" id="paid-title">Geld erhalten</div>
     <div class="modal-sub">Erst jetzt zählt der Verkauf als Einnahme (Zahlungsdatum).</div>
     <div class="form-row">
-        <div class="form-block"><label>Betrag erhalten (€)</label><input type="number" id="paid-amount" step="0.01" inputmode="decimal"></div>
+        <div class="form-block"><label>Betrag erhalten (€)</label><input type="text" id="paid-amount" inputmode="decimal" autocomplete="off" placeholder="0,00"></div>
         <div class="form-block"><label>Datum Geldeingang</label><input type="date" id="paid-date"></div>
     </div>
-    <div class="form-block"><label>Gebühren (€), falls abgezogen</label><input type="number" id="paid-fees" step="0.01" inputmode="decimal" placeholder="0,00"></div>
+    <div class="form-block"><label>Gebühren (€), falls abgezogen</label><input type="text" id="paid-fees" inputmode="decimal" autocomplete="off" placeholder="0,00"></div>
     <div class="btn-row"><button class="btn btn-ghost" onclick="closeModal('modal-paid')">Abbruch</button><button class="btn btn-green" onclick="confirmPaid()">✓ Geld ist da</button></div>
 </div></div>
 
 <div class="modal-backdrop stack" id="modal-costs"><div class="modal-sheet"><div class="modal-handle"></div><div class="modal-title">Kosten zum Gerät</div>
     <div class="modal-sub">Reparatur, Ersatzteile oder Versand, die genau zu diesem Gerät gehören. Allgemeine Kosten (Verpackung auf Vorrat, Gebühren) besser unter Neu, Ausgabe.</div>
     <div class="form-row">
-        <div class="form-block"><label>Betrag (€)</label><input type="number" id="modal-cost-amount" placeholder="0,00" step="0.01" inputmode="decimal"></div>
+        <div class="form-block"><label>Betrag (€)</label><input type="text" id="modal-cost-amount" placeholder="0,00" inputmode="decimal" autocomplete="off"></div>
         <div class="form-block"><label>Datum (bezahlt)</label><input type="date" id="modal-cost-date"></div>
     </div>
     <div class="form-block"><label>Art</label><select id="modal-cost-cat"></select></div>
@@ -593,7 +633,7 @@
         <button data-v="out">Ich zahle zurück</button>
     </div>
     <div class="form-row">
-        <div class="form-block"><label>Betrag (€)</label><input type="number" id="modal-refund-amount" placeholder="0,00" step="0.01" inputmode="decimal"></div>
+        <div class="form-block"><label>Betrag (€)</label><input type="text" id="modal-refund-amount" placeholder="0,00" inputmode="decimal" autocomplete="off"></div>
         <div class="form-block"><label>Datum</label><input type="date" id="modal-refund-date"></div>
     </div>
     <div class="form-block"><label>Notiz</label><input type="text" id="modal-refund-note" placeholder="z.B. Akku nur 75% statt 80%"></div>
@@ -630,8 +670,15 @@
 <div class="modal-backdrop stack2" id="modal-ready"><div class="modal-sheet"><div class="modal-handle"></div>
     <div class="modal-title">Datei bereit ✓</div>
     <div id="ready-info" class="modal-sub"></div>
+    <div id="ready-preview"></div>
     <div class="btn-row"><button class="btn btn-blue" id="ready-share">Teilen / Sichern</button><button class="btn btn-ghost" id="ready-open">Ansehen</button></div>
     <div class="btn-row"><button class="btn btn-ghost" onclick="closeModal('modal-ready')">Schließen</button></div>
+</div></div>
+
+<div class="modal-backdrop stack3" id="modal-ask"><div class="modal-sheet"><div class="modal-handle"></div>
+    <div class="modal-title" id="ask-title">Bist du sicher?</div>
+    <div class="modal-sub" id="ask-text"></div>
+    <div class="btn-row"><button class="btn btn-ghost" id="ask-no">Abbruch</button><button class="btn btn-blue" id="ask-ok">OK</button></div>
 </div></div>
 
 <div class="modal-backdrop stack" id="modal-sold-done"><div class="modal-sheet"><div class="modal-handle"></div>
@@ -646,7 +693,7 @@
 // ════════════════════════════════════════════
 'use strict';
 
-const APP_VERSION = '3.1.0';
+const APP_VERSION = '3.2.1';
 const STORE_KEY = 'resellPro_v3';
 const LEGACY_KEYS = ['resellData_v2', 'resellData_v1'];
 
@@ -729,7 +776,20 @@ const CARRIERS = {
 // ── Utils ─────────────────────────────────────
 const $ = id => document.getElementById(id);
 function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-function num(v) { if (typeof v === 'number') return isFinite(v) ? v : 0; const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? n : 0; }
+// Zahlen aus Eingaben lesen: 12,50 / 12.50 / 1.234,56 / 1234,5 € gehen alle
+function num(v) {
+    if (typeof v === 'number') return isFinite(v) ? v : 0;
+    let s = String(v ?? '').trim().replace(/[€\s  ']/g, '');
+    if (!s) return 0;
+    const lc = s.lastIndexOf(','), ld = s.lastIndexOf('.');
+    if (lc >= 0 && ld >= 0) s = lc > ld ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
+    else if (lc >= 0) s = s.indexOf(',') === lc ? s.replace(',', '.') : s.replace(/,/g, '');
+    else if (/^[-+]?[1-9]\d{0,2}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');   // 1.500 = tausendfünfhundert
+    const n = parseFloat(s);
+    return isFinite(n) ? n : 0;
+}
+// Zahl für ein Eingabefeld: 450 → "450", 12.5 → "12,50"
+function fmtIn(v) { const n = round2(num(v)); if (!n) return ''; return Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ','); }
 function round2(n) { return Math.round((n + Number.EPSILON) * 100) / 100; }
 function fmt(n) { return num(n).toLocaleString('de-DE', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' €'; }
 function fmtSigned(n) { n = num(n); return (n > 0 ? '+' : n < 0 ? '−' : '') + fmt(Math.abs(n)); }
@@ -740,7 +800,11 @@ function parseD(s) { if (!s) return null; const [y,m,d] = s.split('-').map(Numbe
 function fmtD(s) { if (!s) return '–'; const [y,m,d] = s.split('-'); return `${d}.${m}.${y}`; }
 function fmtDShort(s) { if (!s) return '–'; const [y,m,d] = s.split('-'); return `${d}.${m}.`; }
 function daysBetween(s, e) { const a = parseD(s); if (!a) return 0; const b = e ? parseD(e) : parseD(today()); return Math.max(0, Math.round((b - a) / 86400000)); }
-function uid() { return Date.now() * 1000 + Math.floor(Math.random() * 1000); }
+let _lastUid = 0;
+function uid() { let n = Date.now() * 1000 + Math.floor(Math.random() * 1000); if (n <= _lastUid) n = _lastUid + 1; _lastUid = n; return n; }
+function sameId(a, b) { return a != null && b != null && String(a) === String(b); }
+// Zahlen IDs als Zahl führen (ältere Daten hatten teils Text)
+function normId(id) { const n = Number(id); return (typeof id === 'string' && /^\d{1,16}$/.test(id.trim()) && Number.isSafeInteger(n)) ? n : id; }
 function yearOf(s) { return s ? parseInt(s.slice(0, 4)) : null; }
 function sum(arr, f) { return arr.reduce((s, x) => s + num(f ? f(x) : x), 0); }
 function curYear() { return new Date().getFullYear(); }
@@ -766,10 +830,16 @@ function defaultSettings() {
         invoiceNote: '',
         sellerDeclaration: 'Der Verkäufer versichert, dass er rechtmäßiger Eigentümer des Geräts ist, dass es frei von Rechten Dritter ist, nicht gestohlen, unterschlagen oder sonst abhanden gekommen ist und dass keine Aktivierungssperre oder Netzsperre besteht. Er verkauft als Privatperson, Umsatzsteuer ist nicht enthalten.',
         prevYearRevenue: '',    // optional manuell, falls Vorjahr nicht in der App
+        monthGoal: 700,         // Monatsziel Gewinn, 0 = aus
     };
 }
 
 let state = null;
+let envProblem = '';            // App läuft nicht dort, wo sie Daten speichern kann (Vorschau, lokale Datei)
+let importMsg = '';             // letzte Meldung vom Backup Import (sichtbar unter System)
+let loadProblem = '';           // gesetzt, wenn gespeicherte Daten nicht lesbar waren
+let _cache = null;              // Rechen Cache, wird bei jeder Änderung verworfen
+function isObj(x) { return !!x && typeof x === 'object' && !Array.isArray(x); }
 
 function emptyState() {
     return { v: 3, items: [], expenses: [], incomes: [], settings: defaultSettings(), counters: {}, checklist: {}, meta: { created: Date.now(), lastBackup: 0, migratedFrom: null } };
@@ -777,7 +847,7 @@ function emptyState() {
 
 function normalizeItem(i) {
     const it = Object.assign({}, i);
-    it.id = it.id || uid();
+    it.id = it.id ? normId(it.id) : uid();
     it.status = ['transit','inventory','pending','sold','scam'].includes(it.status) ? it.status : 'inventory';
     it.name = String(it.name || 'Unbenannt');
     it.condition = it.condition || '';
@@ -804,13 +874,13 @@ function normalizeItem(i) {
     it.shipDate = isValidDate(it.shipDate) ? it.shipDate : null;     // Versand an Käufer
     it.outCarrier = it.outCarrier || 'DHL';
     it.outTracking = it.outTracking || '';
-    it.adjustments = Array.isArray(it.adjustments) ? it.adjustments.map(a => ({ id: a.id || uid(), date: isValidDate(a.date) ? a.date : it.buyDate, amount: num(a.amount), dir: a.dir === 'out' ? 'out' : 'in', note: a.note || '' })) : [];
+    it.adjustments = Array.isArray(it.adjustments) ? it.adjustments.filter(isObj).map(a => ({ id: a.id || uid(), date: isValidDate(a.date) ? a.date : it.buyDate, amount: num(a.amount), dir: a.dir === 'out' ? 'out' : 'in', note: a.note || '' })) : [];
     if (!Array.isArray(it.costItems)) {
         // Altdaten: Kosten waren eine Summe
         const c = num(it.costs);
         it.costItems = c > 0 ? [{ id: uid(), date: it.sellDate || it.buyDate, amount: c, desc: guessCostDesc(it.notes) || 'Kosten (übernommen)', cat: 'teile' }] : [];
     } else {
-        it.costItems = it.costItems.map(c => ({ id: c.id || uid(), date: isValidDate(c.date) ? c.date : it.buyDate, amount: num(c.amount), desc: c.desc || '', cat: COST_CATS.includes(c.cat) ? c.cat : 'teile' }));
+        it.costItems = it.costItems.filter(isObj).map(c => ({ id: c.id || uid(), date: isValidDate(c.date) ? c.date : it.buyDate, amount: num(c.amount), desc: c.desc || '', cat: COST_CATS.includes(c.cat) ? c.cat : 'teile' }));
     }
     it.costs = round2(sum(it.costItems, c => c.amount));
     // Altdaten aus Notizen lesen (Notizen bleiben unverändert)
@@ -839,14 +909,14 @@ function guessCostDesc(notes) {
 }
 function normalizeExpense(x) {
     return {
-        id: x.id || uid(), nr: x.nr || '', date: isValidDate(x.date) ? x.date : today(), amount: num(x.amount),
+        id: x.id ? normId(x.id) : uid(), nr: x.nr || '', date: isValidDate(x.date) ? x.date : today(), amount: num(x.amount),
         cat: EXP_CATS[x.cat] ? x.cat : 'sonst', desc: x.desc || '', payment: x.payment || '',
-        itemId: x.itemId || null, km: x.km ? num(x.km) : 0, createdAt: x.createdAt || Date.now(),
+        itemId: x.itemId ? normId(x.itemId) : null, km: x.km ? num(x.km) : 0, createdAt: x.createdAt || Date.now(),
     };
 }
 function normalizeIncome(x) {
     return {
-        id: x.id || uid(), nr: x.nr || '', date: isValidDate(x.date) ? x.date : today(), amount: num(x.amount),
+        id: x.id ? normId(x.id) : uid(), nr: x.nr || '', date: isValidDate(x.date) ? x.date : today(), amount: num(x.amount),
         cat: INC_CATS[x.cat] ? x.cat : 'sonst', desc: x.desc || '', payment: x.payment || '',
         customer: Object.assign({ name: '', street: '', city: '', email: '' }, x.customer || {}),
         invoicedAt: x.invoicedAt || 0, invoiceDate: isValidDate(x.invoiceDate) ? x.invoiceDate : '', createdAt: x.createdAt || Date.now(),
@@ -856,14 +926,17 @@ function normalizeState(s) {
     const base = emptyState();
     const st = Object.assign(base, s || {});
     st.v = 3;
-    st.items = (st.items || []).map(normalizeItem);
-    st.expenses = (st.expenses || []).map(normalizeExpense);
-    st.incomes = (st.incomes || []).map(normalizeIncome);
+    const arr = x => Array.isArray(x) ? x.filter(isObj) : [];
+    st.items = arr(st.items).map(normalizeItem);
+    st.expenses = arr(st.expenses).map(normalizeExpense);
+    st.incomes = arr(st.incomes).map(normalizeIncome);
     const ds = defaultSettings();
-    st.settings = Object.assign(ds, st.settings || {});
-    st.settings.company = Object.assign(defaultSettings().company, (s && s.settings && s.settings.company) || {});
+    st.settings = Object.assign(ds, isObj(st.settings) ? st.settings : {});
+    st.settings.company = Object.assign(defaultSettings().company, (s && isObj(s.settings) && isObj(s.settings.company)) ? s.settings.company : {});
     st.settings.reservePct = num(st.settings.reservePct);
     st.settings.kmRate = num(st.settings.kmRate) || 0.30;
+    st.settings.monthGoal = Math.max(0, num(st.settings.monthGoal));
+    if (!isValidDate(st.settings.startDate)) st.settings.startDate = '';
     if (!['ku','diff'].includes(st.settings.taxMode)) st.settings.taxMode = 'ku';
     st.counters = st.counters || {};
     st.checklist = st.checklist || {};
@@ -873,16 +946,35 @@ function normalizeState(s) {
 
 function migrateLegacyArray(arr) {
     const st = emptyState();
-    st.items = arr.map(i => normalizeItem(Object.assign({}, i, { legacy: true })));
+    st.items = arr.filter(isObj).map(i => normalizeItem(Object.assign({}, i, { legacy: true })));
     return st;
 }
 
+function checkEnv() {
+    let inFrame = false;
+    try { inFrame = window.self !== window.top; } catch (e) { inFrame = true; }
+    let storageOk = false;
+    try { localStorage.setItem('__rp_test', '1'); localStorage.removeItem('__rp_test'); storageOk = true; } catch (e) {}
+    if (!storageOk) envProblem = 'Hier darf die App nichts speichern (z.B. Vorschau im Chat oder privates Surfen). Deine echten Daten liegen in der App auf deinem Home Bildschirm, öffne sie dort.';
+    else if (!/^https?:$/.test(location.protocol)) envProblem = 'Die App läuft gerade als lokale Datei bzw. Vorschau, nicht über deine Webseite. Was du hier eingibst oder importierst, landet nicht in deiner richtigen App. Öffne sie über das Symbol auf dem Home Bildschirm.';
+    else if (inFrame) envProblem = 'Die App läuft hier nur als Vorschau. Was du hier eingibst oder importierst, landet nicht in deiner richtigen App. Öffne sie über das Symbol auf dem Home Bildschirm.';
+}
+
 function loadState() {
-    try {
-        const raw = localStorage.getItem(STORE_KEY);
-        if (raw) { state = normalizeState(JSON.parse(raw)); return; }
-    } catch (e) { console.error('v3 load failed', e); }
-    // Migration aus der alten Version
+    let raw = null;
+    try { raw = localStorage.getItem(STORE_KEY); } catch (e) { console.error('localStorage nicht lesbar', e); }
+    if (raw) {
+        try { state = normalizeState(JSON.parse(raw)); return; }
+        catch (e) {
+            // Nie mit Altdaten überschreiben: kaputten Stand sichern und melden
+            console.error('v3 load failed', e);
+            try { localStorage.setItem(`${STORE_KEY}_defekt_${Date.now()}`, raw); } catch (_) {}
+            loadProblem = 'Die gespeicherten Daten konnten nicht gelesen werden. Eine Kopie liegt im Speicher. Bitte unter System dein letztes Backup laden.';
+            state = emptyState();
+            return;
+        }
+    }
+    // Migration aus der alten Version (nur wenn es noch gar keine v3 Daten gibt)
     for (const k of LEGACY_KEYS) {
         try {
             const raw = localStorage.getItem(k);
@@ -901,16 +993,24 @@ function loadState() {
     state = emptyState();
 }
 
-function persist() {
+let _persistTimer = null;
+function persist(quiet) {
+    clearTimeout(_persistTimer); _persistTimer = null;
+    _cache = null;
     try {
         localStorage.setItem(STORE_KEY, JSON.stringify(state));
-        // Spiegel im alten Format: die alte App Version könnte damit weiterarbeiten
-        localStorage.setItem('resellData_v2', JSON.stringify(state.items));
+        return true;
     } catch (e) {
         console.error(e);
-        showToast('Speichern fehlgeschlagen! Backup machen.', 'var(--red)');
+        if (!quiet) showToast(envProblem ? 'Hier kann nichts gespeichert werden (siehe Hinweis im Cockpit).' : 'Speichern fehlgeschlagen! Speicher voll? Bitte Backup machen.', 'var(--red)');
+        return false;
     }
 }
+// Für Eingaben beim Tippen: kurz warten, dann speichern
+function persistSoon() { _cache = null; clearTimeout(_persistTimer); _persistTimer = setTimeout(persist, 400); }
+function flushPersist() { if (_persistTimer) persist(); }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flushPersist(); });
+window.addEventListener('pagehide', flushPersist);
 function save() { persist(); renderAll(); }
 
 // ── Belegnummern ──────────────────────────────
@@ -934,7 +1034,17 @@ function isRelevant(it, phase) {
 }
 
 // ── Kennzahlen pro Gerät ──────────────────────
-function itemCosts(it) { return sum(it.costItems, c => c.amount); }
+// Ausgaben, die unter Neu → Ausgabe einem Gerät zugeordnet wurden
+function linkedCostMap() {
+    if (_cache && _cache.linked) return _cache.linked;
+    const m = new Map();
+    state.expenses.forEach(x => { if (x.itemId) m.set(String(x.itemId), (m.get(String(x.itemId)) || 0) + x.amount); });
+    (_cache = _cache || {}).linked = m;
+    return m;
+}
+function itemOwnCosts(it) { return sum(it.costItems, c => c.amount); }
+function itemLinkedCosts(it) { return linkedCostMap().get(String(it.id)) || 0; }
+function itemCosts(it) { return itemOwnCosts(it) + itemLinkedCosts(it); }
 function itemAdjIn(it) { return sum(it.adjustments.filter(a => a.dir === 'in'), a => a.amount); }
 function itemAdjOut(it) { return sum(it.adjustments.filter(a => a.dir === 'out'), a => a.amount); }
 function itemInvest(it) { return it.buyPrice + itemCosts(it) - itemAdjIn(it); }
@@ -942,6 +1052,29 @@ function itemProfit(it) { return it.sellPrice - itemAdjOut(it) - it.sellShipping
 function itemLoss(it) { return itemInvest(it) + (it.shipDate ? it.sellShipping : 0); }   // bei verschicktem Gerät zählt das Porto mit
 function itemEstProfit(it) { return it.targetPrice ? it.targetPrice - itemInvest(it) : null; }
 function itemMargin(it) { const inv = itemInvest(it); return inv > 0 ? itemProfit(it) / inv * 100 : 0; }
+
+// Gerät liegt im Lager, hat aber noch Daten eines Verkaufs (z.B. von Händler zurück oder nie auf Pending gestellt)
+function hasStaleSale(it) { return (it.status === 'inventory' || it.status === 'transit') && !!(it.shipDate || it.sellDate || it.sellPrice > 0); }
+function staleText(it) {
+    const p = [];
+    if (it.shipDate) p.push(`versendet ${fmtD(it.shipDate)}`);
+    if (it.sellPrice) p.push(`VK ${fmt(it.sellPrice)}`);
+    if (it.sellPlatform) p.push(esc(it.sellPlatform));
+    if (it.sellDate) p.push(`Geld ${fmtD(it.sellDate)}`);
+    return p.join(', ');
+}
+// Verkaufsdaten entfernen (Rücksendung, abgebrochener Verkauf). Bezahltes Porto bleibt als Kosten am Gerät.
+function clearSaleData(it, why) {
+    if (it.sellShipping > 0 && (it.shipDate || it.sellDate)) {
+        it.costItems.push({ id: uid(), date: it.shipDate || it.sellDate, amount: round2(it.sellShipping), desc: `Versand ${why || 'abgebrochener Verkauf'}`, cat: 'versand' });
+        it.costs = round2(itemOwnCosts(it));
+    }
+    if (it.invoiceNr && it.invoicedAt) {
+        it.notes = (it.notes ? it.notes + ' | ' : '') + `Rechnung ${it.invoiceNr} storniert ${fmtD(today())}`;
+        it.invoiceNr = ''; it.invoicedAt = 0; it.invoiceDate = '';
+    }
+    Object.assign(it, { sellPrice: 0, sellDate: null, shipDate: null, sellShipping: 0, sellFees: 0, outTracking: '', sellPlatform: '', sellPayment: '', buyer: { name: '', street: '', city: '', email: '' } });
+}
 
 // § 25a: Differenz je Gerät (Einzeldifferenz). Nebenkosten mindern die Bemessungsgrundlage nicht.
 function itemDiffUst(it) {
@@ -965,19 +1098,19 @@ function modelKey(name) {
 // ── Journal / EÜR ─────────────────────────────
 // Jede Buchung: { date, dir:'in'|'out', amount>0, euer, text, nr, pay, src:{k,id}, kind }
 function buildLedger() {
+    if (_cache && _cache.ledger) return _cache.ledger;
     const s = startDate();
     const E = [];
     const push = e => { if (!e.amount) return; if (s && e.date < s) return; E.push(e); };
     for (const it of state.items) {
         const src = { k: 'item', id: it.id };
-        const pre = s && it.buyDate < s;
-        if (pre) {
-            const gone = it.status === 'sold' ? it.sellDate : it.status === 'pending' ? it.shipDate : null;
+        if (s && it.buyDate < s) {
+            // Vor dem Gewerbebeginn gekauft: zählt nur, wenn das Gerät zum Start noch da war (dann Einlage)
+            const gone = (it.status === 'sold' || it.status === 'pending') ? (it.shipDate || it.sellDate) : null;
             const owned = it.status !== 'scam' && !(gone && gone < s);
-            if (owned) {
-                const before = sum(it.costItems.filter(c => c.date < s), c => c.amount);
-                E.push({ date: s, dir: 'out', amount: round2(it.buyPrice + before), euer: 'ware', kind: 'einlage', text: `Einlage Warenbestand: ${it.name}`, nr: it.ankaufNr, pay: 'Einlage', src });
-            }
+            if (!owned) continue;   // komplett privater Vorgang vor dem Gewerbe
+            const amount = round2(it.buyPrice + sum(it.costItems.filter(c => c.date < s), c => c.amount) - sum(it.adjustments.filter(a => a.dir === 'in' && a.date < s), a => a.amount));
+            if (amount > 0) E.push({ date: s, dir: 'out', amount, euer: 'ware', kind: 'einlage', text: `Einlage Warenbestand: ${it.name}`, nr: it.ankaufNr, pay: 'Einlage', src });
         } else {
             push({ date: it.buyDate, dir: 'out', amount: it.buyPrice, euer: 'ware', kind: 'ankauf', text: `Ankauf ${it.name}`, nr: it.ankaufNr, pay: it.buyPayment, src });
         }
@@ -986,9 +1119,9 @@ function buildLedger() {
             if (a.dir === 'in') push({ date: a.date, dir: 'in', amount: a.amount, euer: 'ware', kind: 'erstattung', text: `Erstattung erhalten: ${it.name}${a.note ? ' (' + a.note + ')' : ''}`, nr: it.ankaufNr, pay: '', src });
             else push({ date: a.date, dir: 'out', amount: a.amount, euer: 'erloes', kind: 'erstattung', text: `Erstattung an Käufer: ${it.name}${a.note ? ' (' + a.note + ')' : ''}`, nr: it.invoiceNr, pay: '', src });
         });
-        // Versandkosten zählen am Versandtag (dann wird bezahlt), auch wenn das Geld vom Käufer noch fehlt
-        if ((it.status === 'sold' || it.status === 'pending') && (it.shipDate || it.sellDate))
-            push({ date: it.shipDate || it.sellDate, dir: 'out', amount: it.sellShipping, euer: 'uebrige', kind: 'versand', text: `Versand: ${it.name}`, nr: it.invoiceNr, pay: '', src });
+        // Versandkosten zählen am Versandtag (dann wird bezahlt), auch wenn das Geld vom Käufer noch fehlt oder es ein Ausfall wurde
+        const vDate = it.shipDate || (it.status === 'sold' ? it.sellDate : null);
+        if (vDate) push({ date: vDate, dir: 'out', amount: it.sellShipping, euer: 'uebrige', kind: 'versand', text: `Versand: ${it.name}`, nr: it.invoiceNr, pay: '', src });
         if (it.status === 'sold' && it.sellDate) {
             push({ date: it.sellDate, dir: 'in', amount: it.sellPrice, euer: 'erloes', kind: 'verkauf', text: `Verkauf ${it.name}`, nr: it.invoiceNr, pay: it.sellPayment, src });
             push({ date: it.sellDate, dir: 'out', amount: it.sellFees, euer: 'uebrige', kind: 'gebuehr', text: `Gebühren: ${it.name}`, nr: it.invoiceNr, pay: '', src });
@@ -997,6 +1130,7 @@ function buildLedger() {
     for (const x of state.expenses) push({ date: x.date, dir: 'out', amount: x.amount, euer: EXP_CATS[x.cat].euer, kind: 'ausgabe', cat: x.cat, text: x.desc || EXP_CATS[x.cat].label, nr: x.nr, pay: x.payment, src: { k: 'exp', id: x.id } });
     for (const x of state.incomes) push({ date: x.date, dir: 'in', amount: x.amount, euer: 'erloes', kind: 'einnahme', text: x.desc || INC_CATS[x.cat].label, nr: x.nr, pay: x.payment, src: { k: 'inc', id: x.id } });
     E.sort((a, b) => a.date.localeCompare(b.date) || (a.nr || '').localeCompare(b.nr || ''));
+    (_cache = _cache || {}).ledger = E;
     return E;
 }
 // Wirkung einer Buchung auf ihr EÜR Feld (positiv = erhöht das Feld)
@@ -1022,7 +1156,7 @@ function kuRevenue(y, ledger) {
 function stockAt(dateStr) {
     // Warenbestand (EK + Kosten) zum Stichtag
     // versendete Geräte (Pending) sind kein Bestand mehr, sondern eine offene Forderung
-    return state.items.filter(it => { const gone = it.status === 'sold' ? it.sellDate : it.status === 'pending' ? it.shipDate : null; return it.status !== 'scam' && it.buyDate <= dateStr && !(gone && gone <= dateStr); })
+    return state.items.filter(it => { const gone = (it.status === 'sold' || it.status === 'pending') ? (it.shipDate || it.sellDate) : null; return it.status !== 'scam' && it.buyDate <= dateStr && !(gone && gone <= dateStr); })
         .map(it => ({ it, value: round2(it.buyPrice + sum(it.costItems.filter(c => c.date <= dateStr), c => c.amount) - sum(it.adjustments.filter(a => a.dir === 'in' && a.date <= dateStr), a => a.amount)) }));
 }
 
@@ -1048,55 +1182,97 @@ function dataYears() {
 }
 
 // ── IndexedDB für Belege ──────────────────────
+// Robust für iOS: Verbindung wird neu geöffnet, wenn iOS sie im Hintergrund kappt
 const FileDB = {
     db: null,
+    opening: null,
     index: {},   // ownerId -> [meta]
     urls: {},
-    open() {
+    ready() {
+        if (this.db) return Promise.resolve(this.db);
+        if (!this.opening) this.opening = this._open().then(db => { this.opening = null; return db; });
+        return this.opening;
+    },
+    open() { return this.ready(); },
+    _open() {
         return new Promise((res) => {
             if (!('indexedDB' in window)) { res(null); return; }
-            const rq = indexedDB.open('resellpro_files', 1);
+            let done = false;
+            const finish = db => { if (!done) { done = true; clearTimeout(timer); res(db); } };
+            const timer = setTimeout(() => finish(null), 5000);
+            let rq;
+            try { rq = indexedDB.open('resellpro_files', 1); } catch (e) { console.error(e); finish(null); return; }
             rq.onupgradeneeded = () => {
                 const db = rq.result;
-                const st = db.createObjectStore('files', { keyPath: 'id' });
-                st.createIndex('owner', 'owner', { unique: false });
+                if (!db.objectStoreNames.contains('files')) {
+                    const st = db.createObjectStore('files', { keyPath: 'id' });
+                    st.createIndex('owner', 'owner', { unique: false });
+                }
             };
-            rq.onsuccess = () => { this.db = rq.result; res(this.db); };
-            rq.onerror = () => { console.error(rq.error); res(null); };
+            rq.onsuccess = () => {
+                const db = rq.result;
+                db.onclose = () => { if (this.db === db) this.db = null; };
+                db.onversionchange = () => { try { db.close(); } catch (e) {} if (this.db === db) this.db = null; };
+                this.db = db;
+                finish(db);
+            };
+            rq.onerror = () => { console.error(rq.error); finish(null); };
+            rq.onblocked = () => console.warn('IndexedDB blockiert');
         });
     },
-    tx(mode) { return this.db.transaction('files', mode).objectStore('files'); },
+    // Eine Aktion im Store ausführen, bei abgerissener Verbindung einmal neu verbinden
+    async run(mode, fn) {
+        for (let attempt = 0; attempt < 2; attempt++) {
+            const db = await this.ready();
+            if (!db) throw new Error('Kein Speicher für Belege verfügbar');
+            try {
+                return await new Promise((res, rej) => {
+                    const tx = db.transaction('files', mode);
+                    const rq = fn(tx.objectStore('files'));
+                    tx.oncomplete = () => res(rq ? rq.result : undefined);
+                    tx.onerror = () => rej(tx.error || (rq && rq.error) || new Error('Speicherfehler'));
+                    tx.onabort = () => rej(tx.error || new Error('Speichern abgebrochen'));
+                });
+            } catch (e) {
+                console.warn('IndexedDB Fehler, neuer Versuch', e);
+                if (this.db === db) this.db = null;
+                try { db.close(); } catch (_) {}
+                if (attempt === 1) throw e;
+            }
+        }
+    },
     async loadIndex() {
         this.index = {};
-        if (!this.db) return;
-        const all = await new Promise((res) => { const r = this.tx('readonly').getAll(); r.onsuccess = () => res(r.result || []); r.onerror = () => res([]); });
+        let all = [];
+        try { all = await this.run('readonly', st => st.getAll()) || []; } catch (e) { console.error(e); return; }
         all.forEach(f => { (this.index[f.owner] = this.index[f.owner] || []).push(this.meta(f)); });
         Object.values(this.index).forEach(a => a.sort((x, y) => x.created - y.created));
     },
     meta(f) { return { id: f.id, owner: f.owner, kind: f.kind, phase: f.phase, name: f.name, type: f.type, created: f.created, w: f.w, h: f.h }; },
-    put(rec) {
-        return new Promise((res, rej) => {
-            if (!this.db) { rej(new Error('Kein Speicher für Fotos verfügbar')); return; }
-            const r = this.tx('readwrite').put(rec);
-            r.onsuccess = () => { const m = this.meta(rec); const arr = (this.index[rec.owner] = this.index[rec.owner] || []); const i = arr.findIndex(x => x.id === rec.id); if (i >= 0) arr[i] = m; else arr.push(m); res(rec); };
-            r.onerror = () => rej(r.error);
-        });
+    async put(rec) {
+        await this.run('readwrite', st => st.put(rec));
+        const m = this.meta(rec); const arr = (this.index[rec.owner] = this.index[rec.owner] || []);
+        const i = arr.findIndex(x => x.id === rec.id); if (i >= 0) arr[i] = m; else arr.push(m);
+        return rec;
     },
-    get(id) { return new Promise((res) => { if (!this.db) return res(null); const r = this.tx('readonly').get(id); r.onsuccess = () => res(r.result || null); r.onerror = () => res(null); }); },
-    del(id) {
-        return new Promise((res) => {
-            if (!this.db) return res();
-            const r = this.tx('readwrite').delete(id);
-            r.onsuccess = () => { Object.keys(this.index).forEach(o => this.index[o] = this.index[o].filter(x => x.id !== id)); if (this.urls[id]) { URL.revokeObjectURL(this.urls[id]); delete this.urls[id]; } res(); };
-            r.onerror = () => res();
-        });
+    async get(id) { try { return (await this.run('readonly', st => st.get(id))) || null; } catch (e) { console.error(e); return null; } },
+    async del(id) {
+        try { await this.run('readwrite', st => st.delete(id)); } catch (e) { console.error(e); }
+        Object.keys(this.index).forEach(o => this.index[o] = this.index[o].filter(x => x.id !== id));
+        if (this.urls[id]) { URL.revokeObjectURL(this.urls[id]); delete this.urls[id]; }
     },
     async delOwner(owner) { for (const m of (this.index[String(owner)] || []).slice()) await this.del(m.id); },
     list(owner, filter) { const a = this.index[String(owner)] || []; return filter ? a.filter(filter) : a; },
-    async url(id) { if (this.urls[id]) return this.urls[id]; const f = await this.get(id); if (!f) return ''; this.urls[id] = URL.createObjectURL(f.blob); return this.urls[id]; },
-    async all() { if (!this.db) return []; return new Promise((res) => { const r = this.tx('readonly').getAll(); r.onsuccess = () => res(r.result || []); r.onerror = () => res([]); }); },
-    async clear() { if (!this.db) return; await new Promise(res => { const r = this.tx('readwrite').clear(); r.onsuccess = res; r.onerror = res; }); this.index = {}; },
+    async url(id) { if (this.urls[id]) return this.urls[id]; const f = await this.get(id); const b = f && fileBlob(f); if (!b) return ''; this.urls[id] = URL.createObjectURL(b); return this.urls[id]; },
+    async all() { try { return (await this.run('readonly', st => st.getAll())) || []; } catch (e) { console.error(e); return []; } },
+    async clear() {
+        try { await this.run('readwrite', st => st.clear()); } catch (e) { console.error(e); }
+        Object.values(this.urls).forEach(u => URL.revokeObjectURL(u));
+        this.index = {}; this.urls = {};
+    },
 };
+// Datensatz → Blob (alte Einträge haben blob, alternativ data als ArrayBuffer)
+function fileBlob(f) { if (!f) return null; if (f.blob instanceof Blob) return f.blob; if (f.data) return new Blob([f.data], { type: f.type || 'application/octet-stream' }); return null; }
 
 function belegCount(owner, phase) { return FileDB.list(owner, f => f.kind === 'beleg' && (!phase || f.phase === phase)).length; }
 function sigOf(owner) { return FileDB.list(owner, f => f.kind === 'sig').slice(-1)[0] || null; }
@@ -1125,7 +1301,9 @@ async function storeFiles(owner, files, phase) {
     for (const f of files) {
         if (f.size > 15 * 1024 * 1024) { showToast(`${f.name} ist zu groß (max 15 MB)`, 'var(--red)'); continue; }
         const c = await compressImage(f);
-        await FileDB.put({ id: 'f' + uid(), owner: String(owner), kind: 'beleg', phase: phase || '', name: f.name || 'beleg', type: c.type, blob: c.blob, w: c.w, h: c.h, created: Date.now() });
+        // Kopie als eigener Blob: Datei Referenzen aus dem iOS Picker können später ungültig werden
+        const blob = (typeof File !== 'undefined' && c.blob instanceof File) ? new Blob([await c.blob.arrayBuffer()], { type: c.type }) : c.blob;
+        await FileDB.put({ id: 'f' + uid(), owner: String(owner), kind: 'beleg', phase: phase || '', name: f.name || 'beleg', type: c.type, blob, w: c.w, h: c.h, created: Date.now() });
         n++;
     }
     return n;
@@ -1154,8 +1332,26 @@ function goBack() { switchTab(ui.prevTab && ui.prevTab !== 'tab-sys' ? ui.prevTa
 
 function openModal(id)  { $(id).classList.add('open'); document.body.style.overflow = 'hidden'; }
 function closeModal(id) {
+    if (id === 'modal-ask' && _askDone) { _askDone(false); return; }
     $(id).classList.remove('open');
     if (!document.querySelector('.modal-backdrop.open')) document.body.style.overflow = '';
+}
+
+// Bestätigung in der App statt confirm(): klappt auch direkt nach der Dateiauswahl auf dem iPhone und in jeder Vorschau
+let _askDone = null;
+function ask(text, o = {}) {
+    if (_askDone) _askDone(false);
+    return new Promise(res => {
+        $('ask-title').textContent = o.title || 'Bist du sicher?';
+        $('ask-text').textContent = text || '';
+        const ok = $('ask-ok'), no = $('ask-no');
+        ok.textContent = o.ok || 'OK'; ok.className = 'btn ' + (o.danger ? 'btn-danger' : 'btn-blue');
+        no.textContent = o.cancel || 'Abbruch';
+        const done = val => { if (_askDone !== done) return; _askDone = null; ok.onclick = no.onclick = null; $('modal-ask').classList.remove('open'); if (!document.querySelector('.modal-backdrop.open')) document.body.style.overflow = ''; res(val); };
+        _askDone = done;
+        ok.onclick = () => done(true); no.onclick = () => done(false);
+        openModal('modal-ask');
+    });
 }
 
 function bindSeg(id, cb) {
@@ -1183,9 +1379,12 @@ function opt(list, value, blank) {
 }
 function fi(id, label, value, o = {}) {
     const type = o.type || 'text';
-    const a = [`id="${id}"`, `type="${type}"`, `value="${esc(value ?? '')}"`];
+    const a = [`id="${id}"`];
+    // Geldfelder als Text mit Zahlen Tastatur: type=number verschluckt auf dem iPhone das Komma
+    if (type === 'number') { a.push('type="text"', 'inputmode="decimal"', 'autocomplete="off"'); if (typeof value === 'number') value = fmtIn(value); }
+    else a.push(`type="${type}"`);
+    a.push(`value="${esc(value ?? '')}"`);
     if (o.ph) a.push(`placeholder="${esc(o.ph)}"`);
-    if (type === 'number') a.push('step="0.01"', 'inputmode="decimal"');
     if (o.on) a.push(`oninput="${o.on}"`);
     if (o.extra) a.push(o.extra);
     return `<div class="form-block"${o.wrap ? ` id="${o.wrap}"` : ''}${o.hidden ? ' style="display:none"' : ''}><label>${esc(label)}</label><input ${a.join(' ')}>${o.hint ? `<div class="hint">${o.hint}</div>` : ''}</div>`;
@@ -1324,31 +1523,35 @@ function updateProfitPreview() {
     } else prev.style.display = 'none';
 }
 
-let savingItem = false;
-async function saveNewItem() {
-    if (savingItem) return;
-    const it = normalizeItem({ status: 'inventory' });
-    const err = readItemForm('add', it, 'add');
-    if (err) { showToast(err, 'var(--red)'); return; }
-    savingItem = true;
-    if (pending.add.length) showToast('Speichere Belege…', 'var(--accent)');
-    it.id = uid(); it.createdAt = Date.now(); it.legacy = false;
-    ensureAnkaufNr(it);
-    state.items.unshift(it);
-    state.meta.lastBuyPlatform = it.buyPlatform; state.meta.lastBuyPayment = it.buyPayment;
-    if (pending.add.length) { try { await storeFiles(it.id, pending.add.map(x => x.file), 'buy'); } catch (e) { showToast('Belege konnten nicht gespeichert werden', 'var(--red)'); } }
-    clearPending('add');
-    persist();
-    savingItem = false;
-    showToast(`✓ ${it.ankaufNr} erfasst`, 'var(--green)');
-    renderAddForm();
-    setTimeout(() => switchTab(it.status === 'transit' ? 'tab-transit' : 'tab-inv'), 250);
+// Schutz gegen Doppeltippen: dieselbe Aktion läuft nie zweimal gleichzeitig
+const _busy = {};
+async function once(key, fn) { if (_busy[key]) return; _busy[key] = true; try { return await fn(); } catch (e) { console.error(e); showToast('Fehler: ' + (e && e.message || e), 'var(--red)'); } finally { _busy[key] = false; } }
+
+function saveNewItem() {
+    return once('item', async () => {
+        const it = normalizeItem({ status: 'inventory' });
+        const err = readItemForm('add', it, 'add');
+        if (err) { showToast(err, 'var(--red)'); return; }
+        it.id = uid(); it.createdAt = Date.now(); it.legacy = false;
+        ensureAnkaufNr(it);
+        state.items.unshift(it);
+        state.meta.lastBuyPlatform = it.buyPlatform; state.meta.lastBuyPayment = it.buyPayment;
+        persist();   // Gerät sofort sichern, Belege danach
+        if (pending.add.length) {
+            showToast('Speichere Belege…', 'var(--accent)');
+            try { await storeFiles(it.id, pending.add.map(x => x.file), 'buy'); } catch (e) { showToast('Belege konnten nicht gespeichert werden: ' + e.message, 'var(--red)'); }
+        }
+        clearPending('add');
+        showToast(`✓ ${it.ankaufNr} erfasst`, 'var(--green)');
+        renderAddForm();
+        setTimeout(() => switchTab(it.status === 'transit' ? 'tab-transit' : 'tab-inv'), 250);
+    });
 }
 
 // ── Ausgaben Formular ──────────────────────────
 function expenseFormHTML(p, x, mode) {
     const cats = Object.entries(EXP_CATS).map(([k, c]) => [k, `${c.icon}  ${c.label}`]);
-    const items = state.items.filter(i => i.status === 'inventory' || i.status === 'transit' || i.id === x.itemId || (i.status === 'sold' && daysBetween(i.sellDate) < 60))
+    const items = state.items.filter(i => i.status === 'inventory' || i.status === 'transit' || i.status === 'pending' || sameId(i.id, x.itemId) || (i.status === 'sold' && daysBetween(i.sellDate) < 60))
         .slice(0, 60).map(i => [String(i.id), `${i.ankaufNr ? i.ankaufNr + '  ' : ''}${i.name}`]);
     let h = '';
     h += fsel(`${p}-cat`, 'Kategorie', cats, x.cat, { on: `toggleKm('${p}')` });
@@ -1377,18 +1580,20 @@ function readExpenseForm(p, x) {
     Object.assign(x, { cat, date, amount, km, desc: v(`${p}-desc`), payment: v(`${p}-payment`), itemId: v(`${p}-item`) ? Number(v(`${p}-item`)) : null });
     return null;
 }
-async function saveNewExpense() {
-    const x = normalizeExpense({});
-    const err = readExpenseForm('xa', x);
-    if (err) { showToast(err, 'var(--red)'); return; }
-    x.id = uid(); x.nr = nextNr('AU', x.date); x.createdAt = Date.now();
-    state.expenses.push(x);
-    state.meta.lastExpCat = x.cat;
-    if (pending.xa.length) { try { await storeFiles(x.id, pending.xa.map(f => f.file), 'exp'); } catch (e) { showToast('Beleg konnte nicht gespeichert werden', 'var(--red)'); } }
-    clearPending('xa');
-    persist();
-    showToast(`✓ ${x.nr}: ${fmt(x.amount)} gebucht`, 'var(--purple)');
-    renderAddForm(); renderAll();
+function saveNewExpense() {
+    return once('exp', async () => {
+        const x = normalizeExpense({});
+        const err = readExpenseForm('xa', x);
+        if (err) { showToast(err, 'var(--red)'); return; }
+        x.id = uid(); x.nr = nextNr('AU', x.date); x.createdAt = Date.now();
+        state.expenses.push(x);
+        state.meta.lastExpCat = x.cat;
+        persist();
+        if (pending.xa.length) { try { await storeFiles(x.id, pending.xa.map(f => f.file), 'exp'); } catch (e) { showToast('Beleg konnte nicht gespeichert werden: ' + e.message, 'var(--red)'); } }
+        clearPending('xa');
+        showToast(`✓ ${x.nr}: ${fmt(x.amount)} gebucht`, 'var(--purple)');
+        renderAddForm(); renderAll();
+    });
 }
 
 // ── Einnahmen Formular ─────────────────────────
@@ -1413,17 +1618,19 @@ function readIncomeForm(p, x) {
         customer: { name: v(`${p}-cName`), street: v(`${p}-cStreet`), city: v(`${p}-cCity`), email: v(`${p}-cEmail`) } });
     return null;
 }
-async function saveNewIncome() {
-    const x = normalizeIncome({});
-    const err = readIncomeForm('ia', x);
-    if (err) { showToast(err, 'var(--red)'); return; }
-    x.id = uid(); x.nr = nextNr('RE', x.date); x.createdAt = Date.now();
-    state.incomes.push(x);
-    if (pending.ia.length) { try { await storeFiles(x.id, pending.ia.map(f => f.file), 'sale'); } catch (e) {} }
-    clearPending('ia');
-    persist();
-    showToast(`✓ ${x.nr}: ${fmt(x.amount)} gebucht`, 'var(--green)');
-    renderAddForm(); renderAll();
+function saveNewIncome() {
+    return once('inc', async () => {
+        const x = normalizeIncome({});
+        const err = readIncomeForm('ia', x);
+        if (err) { showToast(err, 'var(--red)'); return; }
+        x.id = uid(); x.nr = nextNr('RE', x.date); x.createdAt = Date.now();
+        state.incomes.push(x);
+        persist();
+        if (pending.ia.length) { try { await storeFiles(x.id, pending.ia.map(f => f.file), 'sale'); } catch (e) { showToast('Beleg konnte nicht gespeichert werden: ' + e.message, 'var(--red)'); } }
+        clearPending('ia');
+        showToast(`✓ ${x.nr}: ${fmt(x.amount)} gebucht`, 'var(--green)');
+        renderAddForm(); renderAll();
+    });
 }
 
 // ── Belege vor dem Speichern ───────────────────
@@ -1478,9 +1685,12 @@ async function openPhoto(id) {
     photoCurrent = f;
     const isImg = f.type && f.type.startsWith('image/');
     const u = await FileDB.url(id);
-    $('photo-body').innerHTML = isImg ? `<img class="photo-full" src="${u}">` : `<div class="empty-state"><div class="empty-icon">📄</div>${esc(f.name)}<br><br><a class="btn btn-outline-blue" href="${u}" target="_blank" rel="noopener">PDF öffnen</a></div>`;
-    $('photo-del').onclick = async () => { if (!confirm('Beleg löschen?')) return; await FileDB.del(id); closeModal('modal-photo'); refreshOpenSheets(); renderAll(); };
-    $('photo-share').onclick = () => shareFile(f.blob, f.name || 'beleg.jpg');
+    const blob = fileBlob(f);
+    const base = String(f.name || 'beleg').replace(/\.[a-z0-9]{2,5}$/i, '') || 'beleg';
+    $('photo-body').innerHTML = isImg ? `<img class="photo-full" src="${u}" alt="">`
+        : `<iframe class="pdf-frame" src="${u}" title="${esc(f.name)}"></iframe><div class="c-muted" style="font-size:0.75rem;margin-bottom:12px;">${esc(f.name)} · zum Öffnen in einer anderen App auf Teilen tippen</div>`;
+    $('photo-del').onclick = async () => { if (!(await ask('Der Beleg wird endgültig gelöscht.', { title: 'Beleg löschen?', ok: 'Löschen', danger: true }))) return; await FileDB.del(id); closeModal('modal-photo'); refreshOpenSheets(); renderAll(); };
+    $('photo-share').onclick = () => { if (blob) shareFile(blob, `${base}.${extOf(f.type)}`); };
     openModal('modal-photo');
 }
 
@@ -1563,8 +1773,9 @@ function renderInventory() {
     const s = ui.invSort;
     list.sort((a, b) => s === 'buy' ? b.buyPrice - a.buyPrice : s === 'profit' ? (itemEstProfit(b) ?? -1e9) - (itemEstProfit(a) ?? -1e9) : s === 'name' ? a.name.localeCompare(b.name) : a.buyDate.localeCompare(b.buyDate));
     $('inv-count-badge').textContent = all.length;
-    const val = sum(all, itemInvest), est = sum(all.filter(i => i.targetPrice), i => itemEstProfit(i));
-    $('inv-sub').textContent = all.length ? `Gebunden: ${fmt(val)}  ·  erwartet ${fmtSigned(est)}` : 'Bereit zum Verkauf';
+    const withTarget = all.filter(i => i.targetPrice);
+    const val = sum(all, itemInvest), est = sum(withTarget, i => itemEstProfit(i));
+    $('inv-sub').textContent = all.length ? `Gebunden: ${fmt(val)}${withTarget.length ? `  ·  erwartet ${fmtSigned(est)}` : ''}` : 'Bereit zum Verkauf';
     if (!list.length) { $('inventory-list').innerHTML = '<div class="empty-state"><div class="empty-icon">📦</div>Lager leer.</div>'; return; }
     $('inventory-list').innerHTML = list.map(i => {
         const d = daysBetween(i.arrivedDate || i.buyDate);
@@ -1576,6 +1787,7 @@ function renderInventory() {
                 <div class="item-age"><div class="item-age-label">Im Lager</div><div class="item-age-val" style="color:${ageColor};">${d}d</div></div>
             </div>
             ${itemTags(i)}
+            ${hasStaleSale(i) ? staleBoxHTML(i) : ''}
             ${c > 0 ? `<div class="info-block costs-block">Zusatzkosten: ${fmt(c)}</div>` : ''}
             ${i.notes ? `<div class="info-block notes-block">${esc(i.notes)}</div>` : ''}
             <div class="stat-grid">
@@ -1677,33 +1889,66 @@ function openPaidModal(id) {
     const it = getItem(id); if (!it) return;
     ui.modalItemId = it.id;
     $('paid-title').textContent = `Geld erhalten: ${it.name}`;
-    $('paid-amount').value = it.sellPrice || ''; $('paid-date').value = today(); $('paid-fees').value = it.sellFees || '';
+    $('paid-amount').value = fmtIn(it.sellPrice); $('paid-date').value = today(); $('paid-fees').value = fmtIn(it.sellFees);
     openModal('modal-paid');
 }
-function confirmPaid() {
+async function confirmPaid() {
     const it = getItem(ui.modalItemId); if (!it) return;
     const amount = vn('paid-amount'), date = v('paid-date');
     if (v('paid-amount') === '' || !isValidDate(date)) { showToast('Betrag und Datum angeben.', 'var(--red)'); return; }
-    if (it.shipDate && date < it.shipDate && !confirm('Geldeingang liegt vor dem Versanddatum. Trotzdem so buchen?')) return;
+    if (it.shipDate && date < it.shipDate && !(await ask('Der Geldeingang liegt vor dem Versanddatum. Trotzdem so buchen?', { title: 'Datum prüfen' }))) return;
     Object.assign(it, { status: 'sold', sellPrice: amount, sellDate: date, sellFees: vn('paid-fees') });
     if (inBusiness(date)) ensureInvoiceNr(it);
     closeModal('modal-paid'); closeModal('modal-detail'); save();
     showSoldDone(it);
 }
-function backToStock(id) {
+async function backToStock(id) {
     const it = getItem(id); if (!it) return;
-    if (!confirm(`„${it.name}“ zurück ins Lager? (z.B. Käufer abgesprungen oder Rücksendung)${it.invoiceNr ? `\n\nRechnungsnummer ${it.invoiceNr} bleibt am Gerät gespeichert.` : ''}`)) return;
-    it.status = 'inventory'; it.sellDate = null;
+    const extra = it.sellShipping > 0 ? `\n\nDas Porto (${fmt(it.sellShipping)}) bleibt als Kosten am Gerät.` : '';
+    if (!(await ask(`Z.B. Käufer abgesprungen, Händler Angebot abgelehnt oder Rücksendung.\n\nDie Verkaufsdaten werden entfernt.${extra}`, { title: `„${it.name}“ zurück ins Lager?`, ok: 'Zurück ins Lager' }))) return;
+    clearSaleData(it, 'abgebrochener Verkauf');
+    it.status = 'inventory';
     it.notes = (it.notes ? it.notes + ' | ' : '') + `Zurück ins Lager ${fmtD(today())}`;
     closeModal('modal-detail'); save();
     showToast('Zurück im Lager', 'var(--green)');
+}
+// Hinweis an Geräten im Lager, die noch Verkaufsdaten haben
+function staleBoxHTML(it) {
+    return `<div class="stale-box"><strong>Noch Verkaufsdaten gespeichert:</strong> ${staleText(it)}. Wartest du noch aufs Geld oder ist das Gerät zurück?
+        <div class="btn-row"><button class="btn btn-outline-blue btn-sm" onclick="staleToPending(${it.id})">Geld offen: Pending</button><button class="btn btn-ghost btn-sm" onclick="staleClear(${it.id})">Ist zurück: löschen</button></div></div>`;
+}
+function staleToPending(id) {
+    const it = getItem(id); if (!it) return;
+    if (!it.sellPrice || !it.shipDate) {
+        // Daten unvollständig: im Bearbeiten Formular ergänzen lassen
+        openEditModal(it.id);
+        $('edit-status').value = 'pending'; toggleItemFormParts('edit');
+        showToast('Bitte VK Preis und Versanddatum ergänzen', 'var(--accent)');
+        return;
+    }
+    it.status = 'pending';
+    if (it.sellDate && it.sellDate >= it.shipDate) { it.status = 'sold'; }
+    if (inBusiness(it.sellDate || it.shipDate)) ensureInvoiceNr(it);
+    closeModal('modal-detail'); save();
+    showToast(it.status === 'sold' ? '✓ Als verkauft gebucht' : '📦 Unter Pending, wartet aufs Geld', 'var(--accent)');
+    switchTab(it.status === 'sold' ? 'tab-sold' : 'tab-pending');
+}
+async function staleClear(id) {
+    const it = getItem(id); if (!it) return;
+    const extra = it.sellShipping > 0 ? ` Das Porto (${fmt(it.sellShipping)}) bleibt als Kosten am Gerät.` : '';
+    if (!(await ask(`Das Gerät bleibt im Lager.${extra}`, { title: `Verkaufsdaten bei „${it.name}“ löschen?`, ok: 'Löschen' }))) return;
+    clearSaleData(it, 'abgebrochener Verkauf');
+    it.notes = (it.notes ? it.notes + ' | ' : '') + `Verkauf abgebrochen ${fmtD(today())}`;
+    save();
+    if ($('modal-detail').classList.contains('open')) openDetail(it.id, true);
+    showToast('✓ Verkaufsdaten entfernt', 'var(--green)');
 }
 
 // ════════════════════════════════════════════
 //  GERÄT: Details, Bearbeiten, Aktionen
 // ════════════════════════════════════════════
 const STATUS_BADGE = { transit: ['badge-orange', 'Unterwegs'], inventory: ['badge-green', 'Im Lager'], pending: ['badge-accent', 'Pending'], sold: ['badge-muted', 'Verkauft'], scam: ['badge-red', 'Ausfall'] };
-function getItem(id) { return state.items.find(i => i.id === Number(id)); }
+function getItem(id) { return state.items.find(i => sameId(i.id, id)); }
 
 function kvRows(rows) { return `<div class="kv">${rows.filter(r => r[1] !== '' && r[1] != null).map(([k, val]) => `<div class="k">${esc(k)}</div><div class="v">${val}</div>`).join('')}</div>`; }
 
@@ -1719,6 +1964,7 @@ async function openDetail(id, keepScroll) {
         <div><div class="modal-title" style="margin-bottom:4px;">${esc(it.name)}</div>${it.condition ? `<div class="item-cond">${esc(it.condition)}</div>` : ''}</div>
         <span class="badge ${bc}">${bl}</span></div>`;
     if (it.status === 'transit') h += getTrackingHTML(it.carrier, it.tracking);
+    if (hasStaleSale(it)) h += staleBoxHTML(it);
 
     // Ankauf
     h += `<div class="d-section"><div class="d-section-title">Ankauf <span class="mono">${esc(it.ankaufNr || '')}</span></div>`;
@@ -1737,7 +1983,7 @@ async function openDetail(id, keepScroll) {
     const rows = [];
     it.costItems.forEach(c => rows.push(`<div class="row"><div class="r-main"><div class="r-title">${esc(c.desc || EXP_CATS[c.cat].label)}</div><div class="r-sub">${fmtD(c.date)} · ${esc(EXP_CATS[c.cat].label)}</div></div><div class="r-val c-purple">−${fmt(c.amount)}</div><button class="x-btn" onclick="removeCost(${it.id},${c.id})">✕</button></div>`));
     it.adjustments.forEach(a => rows.push(`<div class="row"><div class="r-main"><div class="r-title">${a.dir === 'in' ? 'Erstattung erhalten' : 'Erstattung an Käufer'}</div><div class="r-sub">${fmtD(a.date)}${a.note ? ' · ' + esc(a.note) : ''}</div></div><div class="r-val ${a.dir === 'in' ? 'c-green' : 'c-red'}">${a.dir === 'in' ? '+' : '−'}${fmt(a.amount)}</div><button class="x-btn" onclick="removeAdj(${it.id},${a.id})">✕</button></div>`));
-    const linkedExp = state.expenses.filter(x => x.itemId === it.id);
+    const linkedExp = state.expenses.filter(x => sameId(x.itemId, it.id));
     linkedExp.forEach(x => rows.push(`<div class="row tap" onclick="openEntryEdit('exp',${x.id})"><div class="r-main"><div class="r-title">${esc(x.desc || EXP_CATS[x.cat].label)}</div><div class="r-sub">${fmtD(x.date)} · ${esc(x.nr)} · Ausgabe</div></div><div class="r-val c-purple">−${fmt(x.amount)}</div></div>`));
     h += `<div class="d-section"><div class="d-section-title">Kosten & Erstattungen</div>${rows.length ? rows.join('') : '<div class="c-muted" style="font-size:0.8rem;margin-bottom:8px;">Keine</div>'}
         <div class="btn-row" style="margin-top:8px;"><button class="btn btn-purple btn-sm" onclick="openCostsModal(${it.id})">+ Kosten</button><button class="btn btn-ghost btn-sm" onclick="openRefundModal(${it.id})">Erstattung</button></div></div>`;
@@ -1792,11 +2038,18 @@ function openEditModal(id) {
     $('edit-body').innerHTML = itemFormHTML('edit', it, 'edit');
     openModal('modal-edit');
 }
-function saveEdit() {
+async function saveEdit() {
     const it = getItem(ui.editId); if (!it) return;
     const copy = JSON.parse(JSON.stringify(it));
+    const was = it.status;
     const err = readItemForm('edit', copy, 'edit');
     if (err) { showToast(err, 'var(--red)'); return; }
+    // Verkauft/Pending zurück auf Lager: Verkaufsdaten sauber entfernen (Porto bleibt als Kosten)
+    if ((was === 'sold' || was === 'pending') && (copy.status === 'inventory' || copy.status === 'transit')) {
+        if (!(await ask('Die Verkaufsdaten werden entfernt. Bezahltes Porto bleibt als Kosten am Gerät.', { title: 'Status zurück auf Lager?', ok: 'Weiter' }))) return;
+        clearSaleData(copy, 'abgebrochener Verkauf');
+        copy.notes = (copy.notes ? copy.notes + ' | ' : '') + `Zurück ins Lager ${fmtD(today())}`;
+    }
     Object.assign(it, normalizeItem(copy));
     save(); closeModal('modal-edit');
     showToast('✓ Änderungen gespeichert', 'var(--accent)');
@@ -1841,7 +2094,8 @@ function setSellMode(m) {
 }
 function updateSellPreview() {
     const it = getItem(ui.modalItemId); if (!it) return;
-    const p = num(v('sell-price')) - num(v('sell-shipping')) - num(v('sell-fees')) - itemInvest(it) - itemAdjOut(it);
+    const staleShip = hasStaleSale(it) && (it.shipDate || it.sellDate) ? it.sellShipping : 0;   // altes Porto wird beim Buchen zu Kosten
+    const p = num(v('sell-price')) - num(v('sell-shipping')) - num(v('sell-fees')) - itemInvest(it) - itemAdjOut(it) - staleShip;
     const el = $('sell-preview-val');
     el.textContent = v('sell-price') === '' ? '–' : fmtSigned(p);
     el.style.color = p >= 0 ? 'var(--green)' : 'var(--red)';
@@ -1851,6 +2105,7 @@ function confirmSell() {
     if (v('sell-price') === '' || !isValidDate(date)) { showToast('Preis und Datum angeben!', 'var(--red)'); return; }
     const it = getItem(ui.modalItemId); if (!it) return;
     state.meta.lastSellMode = ui.sellMode;
+    if (hasStaleSale(it)) clearSaleData(it, 'abgebrochener Verkauf');   // alte Daten eines früheren Versuchs
     if (ui.sellMode === 'pending') {
         Object.assign(it, {
             status: 'pending', sellPrice: price, sellDate: null, shipDate: date, sellPlatform: v('sell-platform'), sellPayment: v('sell-payment'),
@@ -1865,7 +2120,7 @@ function confirmSell() {
         return;
     }
     Object.assign(it, {
-        status: 'sold', sellPrice: price, sellDate: date, sellPlatform: v('sell-platform'), sellPayment: v('sell-payment'),
+        status: 'sold', sellPrice: price, sellDate: date, shipDate: null, outTracking: '', sellPlatform: v('sell-platform'), sellPayment: v('sell-payment'),
         sellShipping: vn('sell-shipping'), sellFees: vn('sell-fees'),
         buyer: { name: v('sell-bName'), street: v('sell-bStreet'), city: v('sell-bCity'), email: v('sell-bEmail') },
     });
@@ -1896,13 +2151,13 @@ function confirmCosts() {
     if (amount <= 0 || !isValidDate(date)) { showToast('Gültigen Betrag und Datum eingeben.', 'var(--red)'); return; }
     const it = getItem(ui.modalItemId); if (!it) return;
     it.costItems.push({ id: uid(), date, amount, desc: v('modal-cost-desc'), cat: v('modal-cost-cat') || 'teile' });
-    it.costs = round2(itemCosts(it));
+    it.costs = round2(itemOwnCosts(it));
     closeModal('modal-costs'); save(); showToast(`+ ${fmt(amount)} Kosten gebucht`, 'var(--purple)');
     if ($('modal-detail').classList.contains('open')) openDetail(it.id, true);
 }
-function removeCost(id, cid) {
-    const it = getItem(id); if (!it || !confirm('Kostenposten löschen?')) return;
-    it.costItems = it.costItems.filter(c => c.id !== cid); it.costs = round2(itemCosts(it));
+async function removeCost(id, cid) {
+    const it = getItem(id); if (!it || !(await ask('Der Kostenposten wird gelöscht.', { title: 'Kosten löschen?', ok: 'Löschen', danger: true }))) return;
+    it.costItems = it.costItems.filter(c => !sameId(c.id, cid)); it.costs = round2(itemOwnCosts(it));
     save(); openDetail(id, true);
 }
 function openRefundModal(id, dir) {
@@ -1922,9 +2177,9 @@ function confirmRefund() {
     showToast(ui.refundDir === 'in' ? `+ ${fmt(amount)} Erstattung gebucht` : `− ${fmt(amount)} Erstattung gebucht`, 'var(--accent)');
     if ($('modal-detail').classList.contains('open')) openDetail(it.id, true);
 }
-function removeAdj(id, aid) {
-    const it = getItem(id); if (!it || !confirm('Erstattung löschen?')) return;
-    it.adjustments = it.adjustments.filter(a => a.id !== aid);
+async function removeAdj(id, aid) {
+    const it = getItem(id); if (!it || !(await ask('Die Erstattung wird gelöscht.', { title: 'Erstattung löschen?', ok: 'Löschen', danger: true }))) return;
+    it.adjustments = it.adjustments.filter(a => !sameId(a.id, aid));
     save(); openDetail(id, true);
 }
 function openScamModal(id) { ui.modalItemId = Number(id); $('modal-scam-note').value = ''; openModal('modal-scam'); }
@@ -1939,9 +2194,9 @@ function confirmScam() {
 async function deleteItem(id) {
     const it = getItem(id); if (!it) return;
     const extra = it.ankaufNr || it.invoiceNr ? `\n\nBelegnummer(n) ${[it.ankaufNr, it.invoiceNr].filter(Boolean).join(', ')} werden nicht neu vergeben.` : '';
-    if (!confirm(`„${it.name}“ wirklich löschen? Belege und Fotos dazu werden auch gelöscht.${extra}`)) return;
+    if (!(await ask(`Belege und Fotos dazu werden auch gelöscht.${extra}`, { title: `„${it.name}“ löschen?`, ok: 'Löschen', danger: true }))) return;
     state.items = state.items.filter(i => i.id !== it.id);
-    state.expenses.forEach(x => { if (x.itemId === it.id) x.itemId = null; });
+    state.expenses.forEach(x => { if (sameId(x.itemId, it.id)) x.itemId = null; });
     await FileDB.delOwner(it.id);
     closeModal('modal-detail'); save(); showToast('Gelöscht', 'var(--text-muted)');
 }
@@ -1949,7 +2204,7 @@ async function deleteItem(id) {
 // ── Ausgaben / Einnahmen bearbeiten ────────────
 function openEntryEdit(kind, id) {
     const list = kind === 'exp' ? state.expenses : state.incomes;
-    const x = list.find(e => e.id === Number(id)); if (!x) return;
+    const x = list.find(e => sameId(e.id, id)); if (!x) return;
     ui.entry = { kind, id: x.id };
     $('entry-title').textContent = `${kind === 'exp' ? 'Ausgabe' : 'Einnahme'} ${x.nr || ''}`;
     $('entry-body').innerHTML = (kind === 'exp' ? expenseFormHTML('xe', x, 'edit') : incomeFormHTML('ie', x, 'edit'))
@@ -1963,14 +2218,14 @@ function renderEntryThumbs() { if (ui.entry) renderThumbs('entry-thumbs', ui.ent
 function saveEntryEdit() {
     const e = ui.entry; if (!e) return;
     const list = e.kind === 'exp' ? state.expenses : state.incomes;
-    const x = list.find(r => r.id === e.id); if (!x) return;
+    const x = list.find(r => sameId(r.id, e.id)); if (!x) return;
     const err = e.kind === 'exp' ? readExpenseForm('xe', x) : readIncomeForm('ie', x);
     if (err) { showToast(err, 'var(--red)'); return; }
     save(); closeModal('modal-entry'); showToast('✓ Gespeichert', 'var(--accent)');
     if ($('modal-detail').classList.contains('open') && ui.detailId) openDetail(ui.detailId, true);
 }
 async function deleteEntry() {
-    const e = ui.entry; if (!e || !confirm('Eintrag wirklich löschen? Die Belegnummer wird nicht neu vergeben.')) return;
+    const e = ui.entry; if (!e || !(await ask('Die Belegnummer wird nicht neu vergeben.', { title: 'Eintrag löschen?', ok: 'Löschen', danger: true }))) return;
     if (e.kind === 'exp') state.expenses = state.expenses.filter(x => x.id !== e.id); else state.incomes = state.incomes.filter(x => x.id !== e.id);
     await FileDB.delOwner(e.id);
     closeModal('modal-entry'); save(); showToast('Gelöscht', 'var(--text-muted)');
@@ -2033,6 +2288,8 @@ function computeTodos() {
     if (noImei.length) T.push({ k: 'imei', ico: '#', label: `${noImei.length} Gerät${noImei.length > 1 ? 'e' : ''} ohne IMEI / Seriennummer`, ids: noImei.map(i => i.id), kind: 'item' });
     if (noBuyBeleg.length) T.push({ k: 'buybeleg', ico: '📎', label: `${noBuyBeleg.length} ${noBuyBeleg.length > 1 ? 'Ankäufe' : 'Ankauf'} ohne Beleg`, ids: noBuyBeleg.map(i => i.id), kind: 'item' });
     if (noSaleBeleg.length) T.push({ k: 'salebeleg', ico: '🧾', label: `${noSaleBeleg.length} ${noSaleBeleg.length > 1 ? 'Verkäufe' : 'Verkauf'} ohne Rechnung / Beleg`, ids: noSaleBeleg.map(i => i.id), kind: 'item' });
+    const stale = state.items.filter(hasStaleSale);
+    if (stale.length) T.push({ k: 'stale', ico: '↩', label: `${stale.length} Gerät${stale.length > 1 ? 'e' : ''} im Lager mit alten Verkaufsdaten`, ids: stale.map(i => i.id), kind: 'item' });
     const late = state.items.filter(i => i.status === 'pending' && daysBetween(i.shipDate) > 14);
     if (late.length) T.push({ k: 'late', ico: '⏳', label: `${late.length} ${late.length > 1 ? 'Verkäufe warten' : 'Verkauf wartet'} seit über 14 Tagen auf Geld`, ids: late.map(i => i.id), kind: 'item' });
     if (noExpBeleg.length) T.push({ k: 'expbeleg', ico: '💸', label: `${noExpBeleg.length} Ausgabe${noExpBeleg.length > 1 ? 'n' : ''} ohne Beleg`, ids: noExpBeleg.map(x => x.id), kind: 'exp' });
@@ -2061,7 +2318,7 @@ function openTodoList(k) {
     if (t.kind === 'exp') {
         $('list-body').innerHTML = t.ids.map(id => { const x = state.expenses.find(e => e.id === id); return `<div class="row tap" onclick="closeModal('modal-list');openEntryEdit('exp',${id})"><div class="r-main"><div class="r-title">${esc(x.desc || EXP_CATS[x.cat].label)}</div><div class="r-sub">${esc(x.nr)} · ${fmtD(x.date)}</div></div><div class="r-val">${fmt(x.amount)}</div></div>`; }).join('');
     } else {
-        $('list-body').innerHTML = t.ids.map(id => { const i = getItem(id); return `<div class="row tap" onclick="closeModal('modal-list');openDetail(${id})"><div class="r-main"><div class="r-title">${esc(i.name)}</div><div class="r-sub">${esc(i.ankaufNr || i.invoiceNr || '')} · ${fmtD(k === 'salebeleg' ? i.sellDate : k === 'late' ? i.shipDate : i.buyDate)}</div></div><span class="chev c-muted">›</span></div>`; }).join('');
+        $('list-body').innerHTML = t.ids.map(id => { const i = getItem(id); return `<div class="row tap" onclick="closeModal('modal-list');openDetail(${id})"><div class="r-main"><div class="r-title">${esc(i.name)}</div><div class="r-sub">${esc(i.ankaufNr || i.invoiceNr || '')} · ${fmtD(k === 'salebeleg' ? i.sellDate : (k === 'late' || k === 'stale') ? (i.shipDate || i.sellDate || i.buyDate) : i.buyDate)}</div></div><span class="chev c-muted">›</span></div>`; }).join('');
     }
     openModal('modal-list');
 }
@@ -2083,6 +2340,7 @@ function monthOptions() {
 
 function renderDashboard() {
     $('dash-date-sub').textContent = new Date().toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });
+    $('dash-alert').innerHTML = [envProblem, loadProblem].filter(Boolean).map(t => `<div class="alert-banner"><strong>Achtung:</strong> ${esc(t)}</div>`).join('');
     // Setup Banner
     const c = state.settings.company;
     const missing = [];
@@ -2106,11 +2364,26 @@ function renderDashboard() {
     const [yy, mm] = ui.dashMonth.split('-');
     const from = `${yy}-${mm}-01`, to = `${yy}-${mm}-31`;
     const deals = dealsInPeriod(from, to);
-    const mExp = sum(state.expenses.filter(x => x.date >= from && x.date <= to), x => x.amount);
+    const mExpList = state.expenses.filter(x => x.date >= from && x.date <= to);
+    const mExp = sum(mExpList, x => x.amount);
+    const mExpGeneral = sum(mExpList.filter(x => !x.itemId), x => x.amount);   // zugeordnete Ausgaben stecken schon im Deal Gewinn
     const mBuys = state.items.filter(i => i.buyDate >= from && i.buyDate <= to).length;
     $('kpi-month-profit').textContent = fmt(deals.profit);
     $('kpi-month-profit').className = 'kpi-val ' + (deals.profit >= 0 ? 'c-green' : 'c-red');
-    $('kpi-month-net').textContent = mExp ? `Nach allgemeinen Ausgaben: ${fmt(deals.profit - mExp)}` : '';
+    $('kpi-month-net').textContent = mExpGeneral ? `Nach allgemeinen Ausgaben: ${fmt(deals.profit - mExpGeneral)}` : '';
+    // Monatsziel
+    const goal = state.settings.monthGoal;
+    if (goal > 0) {
+        const pct = Math.max(0, Math.min(100, deals.profit / goal * 100));
+        let proj = '';
+        if (ui.dashMonth === today().slice(0, 7)) {
+            const d = new Date(), dim = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
+            if (d.getDate() >= 5 && deals.profit > 0) proj = `Hochrechnung ca. ${fmt(Math.round(deals.profit / d.getDate() * dim))}`;
+        }
+        const rest = goal - deals.profit;
+        $('kpi-goal').innerHTML = `<div class="progress goal${pct >= 100 ? ' done' : ''}"><div style="width:${pct}%"></div></div>
+            <div class="goal-line"><span>Ziel ${fmt(goal)}: ${Math.round(pct)} %${rest > 0 ? `, noch ${fmt(rest)}` : ' ✓'}</span><span>${proj}</span></div>`;
+    } else $('kpi-goal').innerHTML = '';
     $('kpi-month-sales').textContent = deals.sold.length;
     $('kpi-month-rev').textContent = fmt(deals.revenue);
     $('kpi-month-buys').textContent = mBuys;
@@ -2345,19 +2618,25 @@ function booksExportHTML(y) {
 // ════════════════════════════════════════════
 //  SYSTEM
 // ════════════════════════════════════════════
-function setCompany(k, val) { state.settings.company[k] = val.trim(); persist(); renderDashboard(); }
-function setSetting(k, val) {
+// Firmendaten: schon beim Tippen speichern (falls die App ohne Verlassen des Feldes geschlossen wird)
+function setCompany(k, val) { state.settings.company[k] = String(val ?? '').trim(); persistSoon(); }
+function setSetting(k, val, live) {
     if (k === 'reservePct') val = Math.max(0, Math.min(60, num(val)));
-    if (k === 'kmRate') val = num(val) || 0.30;
+    else if (k === 'kmRate') val = num(val) || 0.30;
+    else if (k === 'monthGoal') val = Math.max(0, round2(num(val)));
+    else if (k === 'prevYearRevenue') val = String(val ?? '').trim();
+    else if (k === 'startDate' && val && !isValidDate(val)) return;
     state.settings[k] = val;
     if (k === 'startDate' && val) state.checklist.gewerbebeginn = true;
+    if (live) { persistSoon(); return; }
     persist(); renderAll();
 }
 function setCheck(k, on) { state.checklist[k] = on; persist(); renderSys(); }
 
 function renderSys() {
     const c = state.settings.company, s = state.settings;
-    const ci = (k, label, ph, type) => fi(`co-${k}`, label, c[k], { ph, type, extra: `onchange="setCompany('${k}', this.value)"` });
+    const ci = (k, label, ph, type) => fi(`co-${k}`, label, c[k], { ph, type, extra: `oninput="setCompany('${k}', this.value)" onchange="setCompany('${k}', this.value); flushPersist()"` });
+    const live = k => `oninput="setSetting('${k}', this.value, true)" onchange="setSetting('${k}', this.value)"`;
     const done = CHECKLIST.filter(x => state.checklist[x.k]).length;
     const lb = state.meta.lastBackup;
     let h = '';
@@ -2374,19 +2653,25 @@ function renderSys() {
     h += `<div class="sys-section"><div class="sys-section-title">🧾 Steuer & Gewerbe</div>
         ${fi('set-start', 'Gewerbebeginn', s.startDate, { type: 'date', extra: `onchange="setSetting('startDate', this.value)"`, hint: 'Ab hier zählt alles für die EÜR. Was du vorher privat gekauft hast und noch im Bestand ist, wird als Einlage gebucht.' })}
         ${fsel('set-mode', 'Umsatzsteuer', [['ku', 'Kleinunternehmer (§ 19 UStG)'], ['diff', 'Regelbesteuerung mit Differenzbesteuerung (§ 25a)']], s.taxMode, { on: `setSetting('taxMode', this.value)` })}
-        ${frow(fi('set-reserve', 'Rücklage ESt (%)', s.reservePct, { type: 'number', extra: `onchange="setSetting('reservePct', this.value)"` }), fi('set-km', 'km Pauschale (€)', s.kmRate, { type: 'number', extra: `onchange="setSetting('kmRate', this.value)"` }))}
-        ${fi('set-prev', 'Umsatz Vorjahr (nur falls nicht in der App)', s.prevYearRevenue, { type: 'number', ph: 'leer lassen', extra: `onchange="setSetting('prevYearRevenue', this.value)"` })}
-        <div class="form-block"><label>Zusatztext auf Rechnungen (optional)</label><textarea rows="3" onchange="setSetting('invoiceNote', this.value)" placeholder="z.B. Hinweis zur Gewährleistung, Dank für den Kauf">${esc(s.invoiceNote)}</textarea></div>
-        <div class="form-block"><label>Erklärung des Verkäufers (Ankaufbeleg)</label><textarea rows="4" onchange="setSetting('sellerDeclaration', this.value)">${esc(s.sellerDeclaration)}</textarea></div>
+        ${frow(fi('set-reserve', 'Rücklage ESt (%)', s.reservePct, { type: 'number', extra: live('reservePct') }), fi('set-km', 'km Pauschale (€)', s.kmRate, { type: 'number', extra: live('kmRate') }))}
+        ${fi('set-prev', 'Umsatz Vorjahr (nur falls nicht in der App)', s.prevYearRevenue, { type: 'number', ph: 'leer lassen', extra: live('prevYearRevenue') })}
+        <div class="form-block"><label>Zusatztext auf Rechnungen (optional)</label><textarea id="set-invoiceNote" rows="3" ${live('invoiceNote')} placeholder="z.B. Hinweis zur Gewährleistung, Dank für den Kauf">${esc(s.invoiceNote)}</textarea></div>
+        <div class="form-block"><label>Erklärung des Verkäufers (Ankaufbeleg)</label><textarea id="set-sellerDeclaration" rows="4" ${live('sellerDeclaration')}>${esc(s.sellerDeclaration)}</textarea></div>
+    </div>`;
+    h += `<div class="sys-section"><div class="sys-section-title">🎯 Ziel</div>
+        ${fi('set-goal', 'Monatsziel Gewinn (€)', s.monthGoal, { type: 'number', ph: '0 = aus', extra: live('monthGoal'), hint: 'Fortschritt siehst du im Cockpit beim Monats Gewinn.' })}
     </div>`;
     h += `<div class="sys-section"><div class="sys-section-title">✅ Gewerbe Checkliste <span class="badge ${done === CHECKLIST.length ? 'badge-green' : 'badge-muted'}">${done}/${CHECKLIST.length}</span></div>
         ${CHECKLIST.map(x => `<label class="check-row${state.checklist[x.k] ? ' done' : ''}"><input type="checkbox"${state.checklist[x.k] ? ' checked' : ''} onchange="setCheck('${x.k}', this.checked)"><div><div class="ct">${esc(x.t)}</div><div class="cd">${esc(x.d)}</div></div></label>`).join('')}
         <p class="c-muted" style="font-size:0.7rem;margin-top:10px;">Allgemeine Hinweise, keine Rechts oder Steuerberatung.</p>
     </div>`;
     h += `<div class="sys-section" id="sys-backup"><div class="sys-section-title">💾 Backup</div>
+        ${envProblem ? `<div class="alert-banner"><strong>Achtung:</strong> ${esc(envProblem)}</div>` : ''}
+        ${importMsg ? `<div class="alert-banner"${importMsg.startsWith('✓') ? ' style="background:var(--green-dim);border-color:rgba(34,197,94,0.35);"' : ''}>${esc(importMsg)}</div>` : ''}
         <p style="margin-bottom:12px;">Deine Daten liegen nur auf diesem Gerät. ${lb ? `Letztes Datei Backup: <strong>${new Date(lb).toLocaleDateString('de-DE')}</strong>.` : '<span class="c-orange">Noch kein Datei Backup.</span>'}</p>
         <div class="btn-row"><button class="btn btn-blue" onclick="exportBackup(true)">Backup inkl. Belege</button><button class="btn btn-ghost" onclick="exportBackup(false)">Nur Daten</button></div>
-        <div class="btn-row"><button class="btn btn-ghost" onclick="$('backup-picker').click()">Backup Datei laden</button></div>
+        <div class="btn-row"><button class="btn btn-ghost" onclick="pickBackup()">Backup Datei laden</button></div>
+        <p class="c-muted" style="font-size:0.72rem;margin-top:8px;">Die Backup Datei muss in der Dateien App liegen (beim Sichern „In Dateien sichern“ wählen). Dann hier „Datei auswählen“ tippen.</p>
         <details class="fold" style="margin-top:12px;background:var(--surface-2);"><summary>Backup als Text (wie früher)</summary>
             <textarea class="backup-area" id="backup-data" rows="6"></textarea>
             <div class="btn-row" style="margin:10px 0 14px;"><button class="btn btn-blue" onclick="copyBackup()">Code kopieren</button><button class="btn btn-ghost" onclick="importBackupText()">Importieren</button></div>
@@ -2402,17 +2687,19 @@ function renderSys() {
     h += `<div class="sys-section"><div class="sys-section-title">ℹ️ Carrier Tracking Links</div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;"><span class="carrier-pill carrier-dhl">DHL</span><span class="carrier-pill carrier-hermes">Hermes</span><span class="carrier-pill carrier-dpd">DPD</span><span class="carrier-pill carrier-gls">GLS</span><span class="carrier-pill carrier-ups">UPS</span></div>
         <p style="font-size:0.78rem;color:var(--text-muted);">„Verfolgen“ öffnet direkt die Tracking Seite des Carriers.</p></div>`;
-    h += `<div class="sys-section"><div class="sys-section-title">⚙️ App</div><p id="sys-storage">Resell Pro ${APP_VERSION}</p></div>`;
+    h += `<div class="sys-section"><div class="sys-section-title">⚙️ App</div><p id="sys-storage">Resell Pro ${APP_VERSION}</p>
+        <p class="c-muted" style="font-size:0.72rem;margin-top:8px;">Wichtig: Das App Symbol auf dem Home Bildschirm nicht löschen, sonst löscht iOS auch die Daten. Für ein Update einfach die index.html auf dem Server ersetzen.</p></div>`;
     h += `<button class="btn btn-danger" style="width:100%;padding:13px;margin-top:10px;" onclick="hardReset()">Hard Reset: alles löschen</button>`;
     $('sys-content').innerHTML = h;
     $('backup-data').value = JSON.stringify(state);
-    if (navigator.storage && navigator.storage.estimate) navigator.storage.estimate().then(e => { const el = $('sys-storage'); if (el) el.textContent = `Resell Pro ${APP_VERSION} · Speicher belegt: ${(e.usage / 1048576).toFixed(1)} MB · ${state.items.length} Geräte, ${state.expenses.length} Ausgaben`; });
+    if (navigator.storage && navigator.storage.estimate) navigator.storage.estimate().catch(() => null).then(e => { if (!e) return; const el = $('sys-storage'); if (el) el.textContent = `Resell Pro ${APP_VERSION} · Speicher belegt: ${(e.usage / 1048576).toFixed(1)} MB · ${state.items.length} Geräte, ${state.expenses.length} Ausgaben`; });
 }
 
 // ════════════════════════════════════════════
 //  RENDER ALL / INIT
 // ════════════════════════════════════════════
 function renderAll() {
+    _cache = null;
     renderDashboard();
     renderTransit();
     renderInventory();
@@ -2423,11 +2710,8 @@ function renderAll() {
 }
 
 async function init() {
+    checkEnv();
     loadState();
-    await FileDB.open();
-    await FileDB.loadIndex();
-    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-
     bindSeg('add-mode', val => { ui.addMode = val; renderAddForm(); });
     bindSeg('inv-sort', val => { ui.invSort = val; renderInventory(); });
     bindSeg('sold-filter', val => { ui.soldFilter = val; renderSold(); });
@@ -2438,17 +2722,41 @@ async function init() {
     initSigPad();
     document.querySelectorAll('.modal-backdrop').forEach(el => el.addEventListener('click', e => { if (e.target === el) closeModal(el.id); }));
 
-    if (isIOS() && !isStandalone() && !localStorage.getItem('installBannerDismissed')) {
+    let dismissed = false;
+    try { dismissed = !!localStorage.getItem('installBannerDismissed'); } catch (e) {}
+    if (isIOS() && !isStandalone() && !dismissed) {
         $('install-banner').classList.add('visible');
         document.body.style.paddingTop = '64px';
     }
+    // Erst anzeigen, dann den Belege Speicher im Hintergrund öffnen (iOS kann dabei hängen)
     renderAddForm();
+    renderAll();
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+    try {
+        const db = await FileDB.ready();
+        if (!db) console.warn('Belege Speicher nicht verfügbar');
+        await FileDB.loadIndex();
+    } catch (e) { console.error(e); }
     renderAll();
 }
 
-if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(e => console.log('SW error:', e)); });
+// ── Service Worker ─────────────────────────────
+// Die App ist jetzt eine einzige Datei. Liegt keine sw.js mehr auf dem Server, wird der alte
+// Service Worker samt Cache entfernt, damit Updates sofort ankommen. Liegt eine sw.js daneben,
+// wird sie benutzt (dann startet die App auch offline).
+async function setupServiceWorker() {
+    if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
+    try {
+        const r = await fetch('./sw.js', { method: 'HEAD', cache: 'no-store' });
+        if (r.ok && /javascript/.test(r.headers.get('content-type') || '')) { await navigator.serviceWorker.register('./sw.js'); return; }
+        if (r.status === 404 || r.status === 410) {
+            for (const reg of await navigator.serviceWorker.getRegistrations()) await reg.unregister();
+            if (window.caches) for (const k of await caches.keys()) if (k.startsWith('resell-pro')) await caches.delete(k);
+        }
+    } catch (e) { /* offline: nichts ändern */ }
 }
+window.addEventListener('load', () => setTimeout(setupServiceWorker, 2000));
+
 // ════════════════════════════════════════════
 //  DATEIEN TEILEN
 // ════════════════════════════════════════════
@@ -2465,20 +2773,34 @@ async function shareFile(blob, filename) {
     }
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
-    a.href = url; a.download = filename; document.body.appendChild(a); a.click();
-    setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 4000);
+    a.href = url; a.download = filename; a.rel = 'noopener'; document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 60000);
     return true;
 }
 
-function readyFile(blob, name, onDone) {
+// Datei fertig: Teilen / Sichern und Vorschau direkt in der App (klappt auch als Home Bildschirm App)
+let _readyUrl = null;
+function readyFile(blob, name, onDone, preview) {
     const kb = blob.size / 1024;
     $('ready-info').innerHTML = `${esc(name)}<br><span class="mono c-muted">${kb > 1024 ? (kb / 1024).toFixed(1) + ' MB' : Math.max(1, Math.round(kb)) + ' KB'}</span>`;
+    const pv = $('ready-preview'); pv.innerHTML = '';
+    if (_readyUrl) { URL.revokeObjectURL(_readyUrl); _readyUrl = null; }
     $('ready-share').onclick = async () => { const ok = await shareFile(blob, name); if (ok && onDone) onDone(); };
-    const isPdf = /pdf/.test(blob.type);
-    $('ready-open').style.display = isPdf ? '' : 'none';
-    $('ready-open').onclick = () => { const u = URL.createObjectURL(blob); window.open(u, '_blank'); setTimeout(() => URL.revokeObjectURL(u), 120000); };
+    const isPdf = /pdf/.test(blob.type), isText = /csv|text\/plain/.test(blob.type);
+    const btn = $('ready-open');
+    btn.textContent = 'Ansehen';
+    btn.style.display = (isPdf || isText) ? '' : 'none';
+    btn.onclick = async () => {
+        if (pv.innerHTML) { pv.innerHTML = ''; btn.textContent = 'Ansehen'; return; }
+        if (preview) pv.innerHTML = `<div class="pv-wrap">${preview().join('')}</div>`;
+        else if (isPdf) { _readyUrl = URL.createObjectURL(blob); pv.innerHTML = `<iframe class="pdf-frame" src="${_readyUrl}" title="${esc(name)}"></iframe>`; }
+        else if (isText) { const t = (await blob.text()).replace(/^\uFEFF/, ''); const lines = t.split(/\r?\n/); pv.innerHTML = `<div class="csv-pre">${esc(lines.slice(0, 300).join('\n'))}${lines.length > 300 ? '\n…' : ''}</div>`; }
+        btn.textContent = 'Vorschau zu';
+    };
     openModal('modal-ready');
 }
+// PDF aus einem PdfDoc fertig machen
+function readyPdf(doc, name, onDone) { readyFile(new Blob([doc.build()], { type: 'application/pdf' }), name, onDone, () => doc.svgPages()); }
 
 // ════════════════════════════════════════════
 //  PDF (minimal, Helvetica, A4)
@@ -2501,6 +2823,10 @@ function winAnsi(str) {
     }
     return out;
 }
+// Text so, wie er im PDF landet (Emoji raus, Sonderzeichen ersetzt), aber wieder als normaler String
+const WIN_REV = Object.fromEntries(Object.entries(WIN_EXTRA).map(([k, b]) => [b, k]));
+function winAnsiText(s) { return [...winAnsi(s)].map(ch => WIN_REV[ch.charCodeAt(0)] || ch).join(''); }
+function bytesToB64(u8) { let bin = ''; for (let i = 0; i < u8.length; i += 0x8000) bin += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(bin); }
 function pdfStr(s) { return '(' + winAnsi(s).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)') + ')'; }
 const _mctx = document.createElement('canvas').getContext('2d');
 function textW(s, size, bold) { _mctx.font = `${bold ? 'bold ' : ''}100px Helvetica, Arial, "Liberation Sans", sans-serif`; return _mctx.measureText(String(s ?? '')).width / 100 * size; }
@@ -2508,13 +2834,14 @@ const f2 = n => (Math.round(n * 100) / 100).toFixed(2);
 
 class PdfDoc {
     constructor() { this.pages = []; this.images = []; this.page = null; }
-    addPage() { this.page = { ops: [] }; this.pages.push(this.page); return this; }
+    addPage() { this.page = { ops: [], dl: [] }; this.pages.push(this.page); return this; }
     text(x, y, s, o = {}) {
         s = String(s ?? ''); if (!s) return 0;
         const size = o.size || 10, w = textW(s, size, o.bold);
         let tx = x; if (o.align === 'right') tx = x - w; else if (o.align === 'center') tx = x - w / 2;
         const col = (o.color || C_DARK).map(c => c.toFixed(3)).join(' ');
         this.page.ops.push(`BT /${o.bold ? 'F2' : 'F1'} ${size} Tf ${col} rg ${f2(tx)} ${f2(PDF_H - y)} Td ${pdfStr(s)} Tj ET`);
+        this.page.dl.push(['t', tx, y, winAnsiText(s), size, !!o.bold, o.color || C_DARK]);
         return w;
     }
     wrap(s, maxW, size, bold) {
@@ -2534,12 +2861,27 @@ class PdfDoc {
         this.wrap(s, maxW, size, o.bold).forEach((l, i) => this.text(x, y + i * lh, l, o));
         return y + this.wrap(s, maxW, size, o.bold).length * lh;
     }
-    line(x1, y1, x2, y2, w = 0.5, col = C_LIGHT) { this.page.ops.push(`${col.map(c => c.toFixed(3)).join(' ')} RG ${f2(w)} w ${f2(x1)} ${f2(PDF_H - y1)} m ${f2(x2)} ${f2(PDF_H - y2)} l S`); }
-    rect(x, y, w, h, col = C_BG) { this.page.ops.push(`${col.map(c => c.toFixed(3)).join(' ')} rg ${f2(x)} ${f2(PDF_H - y - h)} ${f2(w)} ${f2(h)} re f`); }
+    line(x1, y1, x2, y2, w = 0.5, col = C_LIGHT) { this.page.ops.push(`${col.map(c => c.toFixed(3)).join(' ')} RG ${f2(w)} w ${f2(x1)} ${f2(PDF_H - y1)} m ${f2(x2)} ${f2(PDF_H - y2)} l S`); this.page.dl.push(['l', x1, y1, x2, y2, w, col]); }
+    rect(x, y, w, h, col = C_BG) { this.page.ops.push(`${col.map(c => c.toFixed(3)).join(' ')} rg ${f2(x)} ${f2(PDF_H - y - h)} ${f2(w)} ${f2(h)} re f`); this.page.dl.push(['r', x, y, w, h, col]); }
     image(bytes, pw, ph, x, y, w, h) {
         const name = 'Im' + (this.images.length + 1);
         this.images.push({ name, bytes, pw, ph });
         this.page.ops.push(`q ${f2(w)} 0 0 ${f2(h)} ${f2(x)} ${f2(PDF_H - y - h)} cm /${name} Do Q`);
+        this.page.dl.push(['i', bytes, x, y, w, h]);
+    }
+    // Vorschau als SVG Seiten (gleiche Koordinaten wie das PDF), funktioniert überall ohne PDF Viewer
+    svgPages() {
+        const rgb = c => `rgb(${c.map(x => Math.round(x * 255)).join(',')})`;
+        return this.pages.map(p => {
+            const body = p.dl.map(o => {
+                if (o[0] === 't') return `<text x="${f2(o[1])}" y="${f2(o[2])}" font-size="${o[4]}"${o[5] ? ' font-weight="bold"' : ''} fill="${rgb(o[6])}">${esc(o[3])}</text>`;
+                if (o[0] === 'l') return `<line x1="${f2(o[1])}" y1="${f2(o[2])}" x2="${f2(o[3])}" y2="${f2(o[4])}" stroke="${rgb(o[6])}" stroke-width="${f2(o[5])}"/>`;
+                if (o[0] === 'r') return `<rect x="${f2(o[1])}" y="${f2(o[2])}" width="${f2(o[3])}" height="${f2(o[4])}" fill="${rgb(o[5])}"/>`;
+                if (o[0] === 'i') { const d = `data:image/jpeg;base64,${bytesToB64(o[1])}`; return `<image href="${d}" xlink:href="${d}" x="${f2(o[2])}" y="${f2(o[3])}" width="${f2(o[4])}" height="${f2(o[5])}" preserveAspectRatio="none"/>`; }
+                return '';
+            }).join('');
+            return `<svg class="pv-page" viewBox="0 0 ${PDF_W} ${PDF_H}" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif"><rect width="${PDF_W}" height="${PDF_H}" fill="#fff"/>${body}</svg>`;
+        });
     }
     build() {
         const chunks = []; let len = 0; const offsets = [];
@@ -2663,7 +3005,7 @@ function buildInvoicePdf(o) {
     else y = doc.para(PM, y, `Zahlbar sofort ohne Abzug${o.payment ? ' per ' + o.payment : ''}${state.settings.company.iban ? ' auf das unten genannte Konto' : ''}. Vielen Dank für den Kauf!`, PR - PM, { size: 9.5 });
     if (state.settings.invoiceNote) { y += 10; y = doc.para(PM, y, state.settings.invoiceNote, PR - PM, { size: 8.5, color: C_GREY }); }
     pdfFooter(doc);
-    return doc.build();
+    return doc;
 }
 
 function invoiceDataForItem(it) {
@@ -2677,35 +3019,35 @@ function invoiceDataForIncome(x) {
     return { nr: x.nr, date: x.invoiceDate || today(), deliveryDate: x.date, customer: x.customer, lines: [{ title: x.desc || INC_CATS[x.cat].label, details: [], amount: x.amount }], refund: 0, payment: x.payment, paidDate: x.date };
 }
 
-function taxNoGate() {
+async function taxNoGate() {
     if (state.settings.company.taxNo) return true;
-    return confirm('Steuernummer fehlt (Pflichtangabe auf Kleinunternehmer Rechnungen über 250 €). Trotzdem erstellen?');
+    return ask('Die Steuernummer ist Pflicht auf Kleinunternehmer Rechnungen über 250 €. Du trägst sie unter System ein.', { title: 'Steuernummer fehlt', ok: 'Trotzdem erstellen' });
 }
 
-function makeInvoicePdf(id) {
+async function makeInvoicePdf(id) {
     const it = getItem(id); if (!it || (it.status !== 'sold' && it.status !== 'pending')) return;
     if (!checkCompany()) return;
-    if (it.sellPrice > 250 && !taxNoGate()) return;
+    if (it.sellPrice > 250 && !(await taxNoGate())) return;
     if (it.sellPrice > 250 && (!it.buyer.name || !it.buyer.street || !it.buyer.city)) {
-        if (!confirm('Rechnung über 250 €: Name und Anschrift des Käufers sind Pflicht. Trag sie unter Bearbeiten ein. Trotzdem jetzt erstellen?')) return;
+        if (!(await ask('Bei Rechnungen über 250 € sind Name und Anschrift des Käufers Pflicht. Trag sie unter Bearbeiten ein.', { title: 'Käufer fehlt', ok: 'Trotzdem erstellen' }))) return;
     }
     ensureInvoiceNr(it);
     if (!it.invoiceDate) it.invoiceDate = today();
-    const bytes = buildInvoicePdf(invoiceDataForItem(it));
+    const doc = buildInvoicePdf(invoiceDataForItem(it));
     it.invoicedAt = it.invoicedAt || Date.now();
     persist(); renderAll();
     if ($('modal-detail').classList.contains('open')) openDetail(it.id, true);
-    readyFile(new Blob([bytes], { type: 'application/pdf' }), `Rechnung_${it.invoiceNr}.pdf`);
+    readyPdf(doc, `Rechnung_${it.invoiceNr}.pdf`);
 }
-function makeIncomeInvoicePdf(id) {
-    const x = state.incomes.find(e => e.id === Number(id)); if (!x) return;
+async function makeIncomeInvoicePdf(id) {
+    const x = state.incomes.find(e => sameId(e.id, id)); if (!x) return;
     if (!checkCompany()) return;
-    if (x.amount > 250 && !taxNoGate()) return;
+    if (x.amount > 250 && !(await taxNoGate())) return;
     if (!x.invoiceDate) x.invoiceDate = today();
     x.invoicedAt = x.invoicedAt || Date.now();
-    const bytes = buildInvoicePdf(invoiceDataForIncome(x));
+    const doc = buildInvoicePdf(invoiceDataForIncome(x));
     persist();
-    readyFile(new Blob([bytes], { type: 'application/pdf' }), `Rechnung_${x.nr}.pdf`);
+    readyPdf(doc, `Rechnung_${x.nr}.pdf`);
 }
 
 // ── Ankaufbeleg ────────────────────────────────
@@ -2750,7 +3092,7 @@ async function buildAnkaufPdf(it) {
     if (sig) {
         const f = await FileDB.get(sig.id);
         if (f) {
-            const bytes = new Uint8Array(await f.blob.arrayBuffer());
+            const bytes = new Uint8Array(await fileBlob(f).arrayBuffer());
             const dim = jpegSize(bytes) || { w: f.w, h: f.h };
             if (dim && dim.w) {
                 let h = 62, w = h * dim.w / dim.h;
@@ -2767,17 +3109,17 @@ async function buildAnkaufPdf(it) {
     ny = doc.para(PM, ny, 'Eigenbeleg über den Ankauf eines gebrauchten Gegenstands von einer Privatperson. Im Kaufpreis ist keine Umsatzsteuer enthalten.', PR - PM, { size: 7.5, color: C_GREY });
     if (!sig) doc.para(PM, ny + 2, 'Online Kauf ohne Unterschrift: Anzeige, Chatverlauf und Zahlungsnachweis sind unter dieser Belegnummer als Belege abgelegt.', PR - PM, { size: 7.5, color: C_GREY });
     pdfFooter(doc);
-    return doc.build();
+    return doc;
 }
 async function makeAnkaufPdf(id) {
     const it = getItem(id); if (!it) return;
     if (!checkCompany()) return;
     ensureAnkaufNr(it);
-    const bytes = await buildAnkaufPdf(it);
+    const doc = await buildAnkaufPdf(it);
     it.ankaufPdfAt = it.ankaufPdfAt || Date.now();
     persist(); renderAll();
     if ($('modal-detail').classList.contains('open')) openDetail(it.id, true);
-    readyFile(new Blob([bytes], { type: 'application/pdf' }), `Ankaufbeleg_${it.ankaufNr}.pdf`);
+    readyPdf(doc, `Ankaufbeleg_${it.ankaufNr}.pdf`);
 }
 
 // ── EÜR Report ─────────────────────────────────
@@ -2855,9 +3197,9 @@ function buildEuerPdf(y) {
     ensure(60); py += 10;
     py = doc.para(PM, py, 'Erläuterung: Einnahmen und Ausgaben nach Zahlungsdatum (§ 11 EStG). Wareneinkäufe sind im Zeitpunkt der Zahlung Betriebsausgabe. Geräte, die vor dem Gewerbebeginn privat gekauft wurden und zum Gewerbebeginn noch vorhanden waren, sind mit dem Einkaufspreis als Einlage angesetzt. Erstattungen von Verkäufern mindern den Wareneinkauf, Erstattungen an Käufer mindern die Einnahmen.', PR - PM, { size: 8, color: C_GREY });
     foot();
-    return doc.build();
+    return doc;
 }
-function exportEuerPdf(y) { readyFile(new Blob([buildEuerPdf(y)], { type: 'application/pdf' }), `EUER_${y}.pdf`); }
+function exportEuerPdf(y) { readyPdf(buildEuerPdf(y), `EUER_${y}.pdf`); }
 
 // ════════════════════════════════════════════
 //  CSV
@@ -2947,28 +3289,29 @@ function makeZip(files) {
 function safeName(s) { return String(s || '').replace(/[\\/:*?"<>|]+/g, '_').replace(/\s+/g, '_').slice(0, 60); }
 function extOf(type) { return /pdf/.test(type) ? 'pdf' : /png/.test(type) ? 'png' : /heic/.test(type) ? 'heic' : 'jpg'; }
 
-async function exportPackage(y) {
+function exportPackage(y) { return once('package', () => _exportPackage(y)); }
+async function _exportPackage(y) {
     showToast('Paket wird erstellt…', 'var(--accent)');
     try {
         const files = [], te = new TextEncoder();
         const add = (name, data) => files.push({ name: `ResellPro_${y}/${name}`, data: typeof data === 'string' ? te.encode(data) : data });
-        add(`EUER_${y}.pdf`, buildEuerPdf(y));
-        ['euer', 'journal', 'ankauf', 'verkauf', 'ausgaben', 'bestand'].forEach(k => add(`${CSV_NAMES[k]}_${y}.csv`, csvData(k, y)));
         const canPdf = (() => { const c = state.settings.company; return (c.name || c.owner) && c.street && c.city; })();
-        const einl = new Set(einlagenFor(y).map(e => e.src.id));
-        const buys = state.items.filter(i => inYearBiz(i.buyDate, y) || einl.has(i.id));
+        const einl = new Set(einlagenFor(y).map(e => String(e.src.id)));
+        const buys = state.items.filter(i => inYearBiz(i.buyDate, y) || einl.has(String(i.id)));
+        // Fehlende Ankaufnummern zuerst vergeben, damit Journal und Belege dieselben Nummern haben
         let changed = false;
-        for (const it of buys) {
-            if (!it.ankaufNr) { ensureAnkaufNr(it); changed = true; }
-            if (canPdf) add(`Belege/Ankaufbelege/${safeName(it.ankaufNr)}_${safeName(it.name)}.pdf`, await buildAnkaufPdf(it));
-        }
+        for (const it of buys) if (!it.ankaufNr) { ensureAnkaufNr(it); changed = true; }
+        if (changed) persist();
+        add(`EUER_${y}.pdf`, buildEuerPdf(y).build());
+        ['euer', 'journal', 'ankauf', 'verkauf', 'ausgaben', 'bestand'].forEach(k => add(`${CSV_NAMES[k]}_${y}.csv`, csvData(k, y)));
+        if (canPdf) for (const it of buys) add(`Belege/Ankaufbelege/${safeName(it.ankaufNr)}_${safeName(it.name)}.pdf`, (await buildAnkaufPdf(it)).build());
         const sales = state.items.filter(i => i.status === 'sold' && inYearBiz(i.sellDate, y) && i.invoicedAt);
-        if (canPdf) sales.forEach(it => add(`Belege/Rechnungen/${safeName(it.invoiceNr)}.pdf`, buildInvoicePdf(invoiceDataForItem(it))));
-        state.incomes.filter(x => inYearBiz(x.date, y) && x.invoicedAt).forEach(x => canPdf && add(`Belege/Rechnungen/${safeName(x.nr)}.pdf`, buildInvoicePdf(invoiceDataForIncome(x))));
+        if (canPdf) sales.forEach(it => add(`Belege/Rechnungen/${safeName(it.invoiceNr)}.pdf`, buildInvoicePdf(invoiceDataForItem(it)).build()));
+        if (canPdf) state.incomes.filter(x => inYearBiz(x.date, y) && x.invoicedAt).forEach(x => add(`Belege/Rechnungen/${safeName(x.nr)}.pdf`, buildInvoicePdf(invoiceDataForIncome(x)).build()));
         // Fotos
         const owners = [];
         state.items.forEach(i => {
-            if (inYearBiz(i.buyDate, y) || einl.has(i.id)) owners.push({ id: i.id, phase: 'buy', nr: i.ankaufNr || 'ohne_Nr', label: i.name });
+            if (inYearBiz(i.buyDate, y) || einl.has(String(i.id))) owners.push({ id: i.id, phase: 'buy', nr: i.ankaufNr || 'ohne_Nr', label: i.name });
             if (i.status === 'sold' && inYearBiz(i.sellDate, y)) owners.push({ id: i.id, phase: 'sale', nr: i.invoiceNr || i.ankaufNr || 'ohne_Nr', label: i.name });
         });
         state.expenses.filter(x => yearOf(x.date) === y).forEach(x => owners.push({ id: x.id, phase: 'exp', nr: x.nr, label: x.desc }));
@@ -2978,9 +3321,9 @@ async function exportPackage(y) {
             const metas = FileDB.list(o.id, f => f.kind === 'beleg' && (f.phase === o.phase || (o.phase === 'buy' && !f.phase)));
             let k = 0;
             for (const m of metas) {
-                const f = await FileDB.get(m.id); if (!f) continue;
+                const f = await FileDB.get(m.id); const b = fileBlob(f); if (!b) continue;
                 k++; photoCount++;
-                add(`Belege/Fotos/${safeName(o.nr)}_${o.phase === 'buy' ? 'Ankauf' : o.phase === 'sale' ? 'Verkauf' : 'Ausgabe'}_${k}.${extOf(f.type)}`, new Uint8Array(await f.blob.arrayBuffer()));
+                add(`Belege/Fotos/${safeName(o.nr)}_${o.phase === 'buy' ? 'Ankauf' : o.phase === 'sale' ? 'Verkauf' : 'Ausgabe'}_${k}.${extOf(f.type)}`, new Uint8Array(await b.arrayBuffer()));
             }
         }
         const c = state.settings.company;
@@ -3003,7 +3346,6 @@ async function exportPackage(y) {
             'Belegnummern: AK = Ankauf, RE = Rechnung / Verkauf, AU = Ausgabe.',
             'Buchungsbelege 8 Jahre aufbewahren, Bücher und Aufzeichnungen 10 Jahre.',
         ].join('\r\n'));
-        if (changed) persist();
         const zip = makeZip(files);
         readyFile(zip, `ResellPro_${y}_Steuerpaket.zip`);
         if (!canPdf) showToast('Ohne Firmendaten: Paket ohne Ankaufbelege und Rechnungen erstellt', 'var(--orange)');
@@ -3019,39 +3361,88 @@ async function exportPackage(y) {
 function blobToB64(blob) { return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1] || ''); r.onerror = rej; r.readAsDataURL(blob); }); }
 function b64ToBlob(b64, type) { const bin = atob(b64 || ''); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new Blob([u], { type: type || 'application/octet-stream' }); }
 
-async function exportBackup(withFiles) {
+function exportBackup(withFiles) { return once('backup', () => _exportBackup(withFiles)); }
+async function _exportBackup(withFiles) {
     showToast('Backup wird erstellt…', 'var(--accent)');
-    const payload = { app: 'resell-pro', v: 3, exportedAt: new Date().toISOString(), state, files: [] };
+    flushPersist();
+    // In Teilen zusammensetzen statt einem riesigen String (schont den Speicher bei vielen Fotos)
+    const parts = [`{"app":"resell-pro","v":3,"version":${JSON.stringify(APP_VERSION)},"exportedAt":${JSON.stringify(new Date().toISOString())},"state":`, JSON.stringify(state), ',"files":['];
+    let n = 0;
     if (withFiles) {
-        const all = await FileDB.all();
-        for (const f of all) payload.files.push(Object.assign(FileDB.meta(f), { data: await blobToB64(f.blob) }));
+        for (const f of await FileDB.all()) {
+            const b = fileBlob(f); if (!b) continue;
+            parts.push((n++ ? ',' : '') + JSON.stringify(Object.assign(FileDB.meta(f), { data: await blobToB64(b) })));
+        }
     }
-    const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
+    parts.push(']}');
+    const blob = new Blob(parts, { type: 'application/json' });
     readyFile(blob, `ResellPro_Backup_${today()}${withFiles ? '_mit_Belegen' : ''}.json`, () => { state.meta.lastBackup = Date.now(); persist(); renderAll(); });
 }
 
-async function importBackupData(obj) {
-    let ns, files = [];
-    if (Array.isArray(obj)) ns = migrateLegacyArray(obj);
-    else if (obj && obj.app === 'resell-pro' && obj.state) { ns = obj.state; files = obj.files || []; }
-    else if (obj && Array.isArray(obj.items)) ns = obj;
-    else throw new Error('Unbekanntes Format');
-    const n = normalizeState(ns);
-    if (!confirm(`Backup laden? ${n.items.length} Geräte, ${n.expenses.length} Ausgaben${files.length ? `, ${files.length} Belege` : ''}.\n\nDie aktuellen Daten werden ersetzt. Eine Sicherung davon bleibt im Speicher.`)) return;
-    try { localStorage.setItem('resellPro_v3_beforeImport', JSON.stringify(state)); } catch (e) {}
-    state = n;
-    if (Array.isArray(obj)) state.meta.migratedFrom = 'import';
-    if (files.length) {
-        await FileDB.clear();
-        for (const f of files) await FileDB.put({ id: f.id, owner: String(f.owner), kind: f.kind, phase: f.phase, name: f.name, type: f.type, w: f.w, h: f.h, created: f.created || Date.now(), blob: b64ToBlob(f.data, f.type) });
-    }
-    persist(); renderAddForm(); renderAll();
-    showToast('✓ Backup geladen', 'var(--green)');
+// ── Backup laden ──────────────────────────────
+function importFail(msg) {
+    importMsg = 'Import fehlgeschlagen: ' + msg;
+    showToast(importMsg, 'var(--red)');
+    if (ui.tab === 'tab-sys') renderSys();
+    return false;
+}
+function pickBackup() {
+    const bp = $('backup-picker');
+    bp.value = '';
+    bp.click();
+}
+function readFileText(f) {
+    if (f.text) return f.text();
+    return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result || '')); r.onerror = () => rej(r.error || new Error('Lesefehler')); r.readAsText(f); });
 }
 async function onBackupPicked(e) {
-    const f = e.target.files[0]; e.target.value = ''; if (!f) return;
-    try { await importBackupData(JSON.parse(await f.text())); }
-    catch (err) { showToast('Ungültige Backup Datei: ' + err.message, 'var(--red)'); }
+    const input = e.target, f = input.files && input.files[0];
+    if (!f) return;
+    showToast('Backup wird gelesen…', 'var(--accent)');
+    let text;
+    try { text = await readFileText(f); }   // erst lesen, dann das Feld leeren (iOS)
+    catch (err) { input.value = ''; return importFail(`Die Datei ließ sich nicht lesen (${err && err.message || err}). Lege sie in die Dateien App und versuch es nochmal.`); }
+    input.value = '';
+    let obj;
+    try { obj = JSON.parse(String(text).replace(/^\uFEFF/, '').trim()); }
+    catch (err) { return importFail(`„${f.name}“ ist keine Backup Datei (kein gültiges JSON).`); }
+    await importBackupData(obj, f.name);
+}
+async function importBackupData(obj, fileName) {
+    let ns, files = [];
+    if (Array.isArray(obj)) ns = migrateLegacyArray(obj);
+    else if (isObj(obj) && isObj(obj.state) && (obj.app === 'resell-pro' || Array.isArray(obj.state.items))) { ns = obj.state; files = Array.isArray(obj.files) ? obj.files.filter(isObj) : []; }
+    else if (isObj(obj) && Array.isArray(obj.items)) ns = obj;
+    else return importFail(`${fileName ? `„${fileName}“` : 'Der Text'} ist kein Resell Pro Backup.`);
+    let n;
+    try { n = normalizeState(ns); } catch (err) { console.error(err); return importFail('Das Backup ist beschädigt: ' + (err && err.message || err)); }
+    const when = obj && obj.exportedAt && !isNaN(new Date(obj.exportedAt)) ? ` vom ${new Date(obj.exportedAt).toLocaleDateString('de-DE')}` : '';
+    const pl = (k, one, many) => `${k} ${k === 1 ? one : many}`;
+    const what = `${pl(n.items.length, 'Gerät', 'Geräte')}, ${pl(n.expenses.length, 'Ausgabe', 'Ausgaben')}${n.incomes.length ? `, ${pl(n.incomes.length, 'Einnahme', 'Einnahmen')}` : ''}${files.length ? `, ${pl(files.length, 'Beleg', 'Belege')}` : ''}`;
+    const ok = await ask(`${what}.\n\nDie aktuellen Daten in der App werden ersetzt. Eine Sicherung davon bleibt im Speicher.${envProblem ? '\n\nAchtung: ' + envProblem : ''}`, { title: `Backup${when} laden?`, ok: 'Backup laden' });
+    if (!ok) { showToast('Import abgebrochen', 'var(--text-muted)'); return false; }
+    const old = state;
+    try { localStorage.setItem('resellPro_v3_beforeImport', JSON.stringify(old)); } catch (e) {}
+    state = n;
+    if (Array.isArray(obj)) state.meta.migratedFrom = 'import';
+    if (!persist(true)) {
+        try { localStorage.removeItem('resellPro_v3_beforeImport'); } catch (e) {}
+        if (!persist(true)) { state = old; _cache = null; return importFail(envProblem || 'Speichern nicht möglich, der Speicher ist voll oder gesperrt.'); }
+    }
+    loadProblem = '';
+    let bad = 0;
+    if (files.length) {
+        showToast(`Belege werden geladen… (${files.length})`, 'var(--accent)');
+        await FileDB.clear();
+        for (const f of files) {
+            try { await FileDB.put({ id: f.id, owner: String(f.owner), kind: f.kind, phase: f.phase, name: f.name, type: f.type, w: f.w, h: f.h, created: f.created || Date.now(), blob: b64ToBlob(f.data, f.type) }); }
+            catch (e) { bad++; console.error(e); }
+        }
+    }
+    importMsg = `✓ Backup${when} geladen: ${what}${bad ? `, ${bad} Belege fehlgeschlagen` : ''}.`;
+    try { renderAddForm(); renderAll(); if (ui.tab === 'tab-sys') renderSys(); } catch (e) { console.error(e); }
+    showToast(bad ? `Backup geladen, ${bad} Belege fehlgeschlagen` : '✓ Backup geladen', bad ? 'var(--orange)' : 'var(--green)');
+    return true;
 }
 function copyBackup() {
     const el = $('backup-data');
@@ -3060,12 +3451,14 @@ function copyBackup() {
     else { el.select(); document.execCommand('copy'); done(); }
 }
 async function importBackupText() {
-    try { await importBackupData(JSON.parse($('backup-data').value)); }
-    catch (e) { showToast('Ungültiger Code.', 'var(--red)'); }
+    let obj;
+    try { obj = JSON.parse(String($('backup-data').value).replace(/^\uFEFF/, '').trim()); }
+    catch (e) { return importFail('Der eingefügte Text ist kein gültiges Backup (kein JSON).'); }
+    await importBackupData(obj);
 }
 async function hardReset() {
-    if (!confirm('Wirklich ALLES löschen, auch alle Belegfotos? Vorher Backup machen!')) return;
-    if (!confirm('Letzte Chance: alles unwiderruflich löschen?')) return;
+    if (!(await ask('Alle Geräte, Buchungen und Belegfotos auf diesem Gerät werden gelöscht. Vorher Backup machen!', { title: 'Wirklich ALLES löschen?', ok: 'Alles löschen', danger: true }))) return;
+    if (!(await ask('Das lässt sich nicht rückgängig machen.', { title: 'Letzte Chance', ok: 'Endgültig löschen', danger: true }))) return;
     try { localStorage.setItem('resellPro_v3_beforeReset', JSON.stringify(state)); } catch (e) {}
     state = emptyState();
     await FileDB.clear();
